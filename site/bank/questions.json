@@ -1,0 +1,1562 @@
+[
+  {
+    "id": "imperialismo-1-01",
+    "topic": "imperialismo",
+    "level": 1,
+    "prompt": "¿Qué distingue al imperialismo de una relación comercial entre iguales?",
+    "options": [
+      "Una potencia impone su influencia o control a otro territorio.",
+      "Las dos partes conservan idéntica capacidad de decisión.",
+      "Solo existe intercambio voluntario de mercancías.",
+      "Los dos Estados se fusionan por un referéndum común."
+    ],
+    "explanation": "El rasgo clave es la desigualdad de poder y la imposición del control."
+  },
+  {
+    "id": "imperialismo-1-02",
+    "topic": "imperialismo",
+    "level": 1,
+    "prompt": "¿Qué buscaban muchas industrias europeas en las colonias?",
+    "options": [
+      "Materias primas y mercados para sus productos.",
+      "La desaparición de las rutas marítimas.",
+      "Eliminar las inversiones en el exterior.",
+      "Mantener la producción solo para autoconsumo."
+    ],
+    "explanation": "El acceso a suministros y compradores fue un incentivo, junto a motivos estratégicos y políticos."
+  },
+  {
+    "id": "imperialismo-1-03",
+    "topic": "imperialismo",
+    "level": 1,
+    "prompt": "¿Qué combinación favoreció militarmente la expansión colonial europea?",
+    "options": [
+      "Armamento industrial y transporte a vapor.",
+      "El abandono de la navegación y la artillería.",
+      "La desaparición de las comunicaciones de larga distancia.",
+      "El desarme general de las grandes potencias."
+    ],
+    "explanation": "El transporte y las armas industriales facilitaron campañas y abastecimiento."
+  },
+  {
+    "id": "imperialismo-1-04",
+    "topic": "imperialismo",
+    "level": 1,
+    "prompt": "¿Qué argumento utilizaba la llamada misión civilizadora?",
+    "options": [
+      "Presentar el dominio colonial como una obligación moral.",
+      "Reconocer el derecho automático a la independencia.",
+      "Defender el intercambio cultural en igualdad.",
+      "Prohibir la enseñanza europea fuera de Europa."
+    ],
+    "explanation": "La justificación ocultaba la coerción y se apoyaba en jerarquías racistas."
+  },
+  {
+    "id": "imperialismo-1-05",
+    "topic": "imperialismo",
+    "level": 1,
+    "prompt": "¿Para qué se convocó la Conferencia de Berlín de 1884–1885?",
+    "options": [
+      "Para acordar reglas entre potencias sobre comercio y nuevas ocupaciones en África.",
+      "Para decidir los tratados de paz de 1919.",
+      "Para cerrar la ruta del canal de Suez.",
+      "Para crear un gobierno africano elegido por sufragio."
+    ],
+    "explanation": "Fijó reglas y aceleró la competencia colonial, sin repartir en una sesión todo el continente."
+  },
+  {
+    "id": "imperialismo-1-06",
+    "topic": "imperialismo",
+    "level": 1,
+    "prompt": "¿Quién dominó el Estado Libre del Congo antes de su anexión por Bélgica?",
+    "options": [
+      "Leopoldo II, como soberano del Estado Libre.",
+      "El gobierno francés desde París.",
+      "El Parlamento británico desde Londres.",
+      "El emperador alemán Guillermo II."
+    ],
+    "explanation": "En 1908 Bélgica anexionó el territorio que había estado bajo la autoridad personal de Leopoldo II."
+  },
+  {
+    "id": "imperialismo-1-07",
+    "topic": "imperialismo",
+    "level": 1,
+    "prompt": "¿Por qué era estratégico el canal de Suez para el Reino Unido?",
+    "options": [
+      "Acortaba la ruta marítima hacia el océano Índico y la India.",
+      "Conectaba el Atlántico con el Pacífico en América.",
+      "Era la única salida del mar Báltico.",
+      "Eliminaba la necesidad de navegar por el Mediterráneo."
+    ],
+    "explanation": "Une Mediterráneo y mar Rojo y evita rodear África."
+  },
+  {
+    "id": "imperialismo-1-08",
+    "topic": "imperialismo",
+    "level": 1,
+    "prompt": "¿Qué potencia gobernó la India mediante el Raj a partir de 1858?",
+    "options": [
+      "Reino Unido.",
+      "Francia.",
+      "Países Bajos.",
+      "Portugal."
+    ],
+    "explanation": "Tras la rebelión de 1857, la Corona británica asumió la administración que ejercía la compañía."
+  },
+  {
+    "id": "imperialismo-1-09",
+    "topic": "imperialismo",
+    "level": 1,
+    "prompt": "¿Cuál fue una posesión destacada de Francia en el norte de África?",
+    "options": [
+      "Argelia.",
+      "Libia.",
+      "Egipto.",
+      "Angola."
+    ],
+    "explanation": "La conquista francesa de Argelia empezó en 1830. Angola estaba en el África austral bajo Portugal."
+  },
+  {
+    "id": "imperialismo-1-10",
+    "topic": "imperialismo",
+    "level": 1,
+    "prompt": "¿Qué caso muestra resistencia militar africana con victoria frente a una potencia europea en 1896?",
+    "options": [
+      "Etiopía frente a Italia en Adua.",
+      "Egipto frente a Francia en Fachoda.",
+      "El Congo frente a Bélgica en Berlín.",
+      "Marruecos frente a Alemania en Algeciras."
+    ],
+    "explanation": "La victoria de Menelik II en Adua preservó entonces la independencia de Etiopía."
+  },
+  {
+    "id": "imperialismo-1-11",
+    "topic": "imperialismo",
+    "level": 1,
+    "prompt": "¿Qué disputaban principalmente Reino Unido y Francia en Fachoda en 1898?",
+    "options": [
+      "La influencia estratégica en la cuenca del Nilo.",
+      "El control de Corea y Manchuria.",
+      "La soberanía sobre el estrecho de Gibraltar.",
+      "El acceso a los puertos del Báltico."
+    ],
+    "explanation": "Sus proyectos de expansión africana chocaron en lo que hoy es Sudán del Sur."
+  },
+  {
+    "id": "imperialismo-1-12",
+    "topic": "imperialismo",
+    "level": 1,
+    "prompt": "¿Cómo se distingue un protectorado colonial típico de una colonia de administración directa?",
+    "options": [
+      "Conserva autoridades locales, pero la potencia limita su soberanía.",
+      "El territorio protegido dirige la política exterior de la metrópoli.",
+      "Solo permite comercio sin intervención política.",
+      "La potencia renuncia a ejercer influencia o control."
+    ],
+    "explanation": "Los gobiernos locales podían seguir existiendo bajo supervisión exterior."
+  },
+  {
+    "id": "imperialismo-1-13",
+    "topic": "imperialismo",
+    "level": 1,
+    "prompt": "¿Qué era una esfera de influencia?",
+    "options": [
+      "Una zona donde una potencia reclamaba ventajas especiales sin anexionarla necesariamente.",
+      "Una alianza militar de derechos idénticos.",
+      "Un país que había renunciado a comerciar.",
+      "Una colonia poblada exclusivamente por emigrantes europeos."
+    ],
+    "explanation": "La potencia puede dominar el comercio o la política sin administrar directamente todo el territorio."
+  },
+  {
+    "id": "imperialismo-1-14",
+    "topic": "imperialismo",
+    "level": 1,
+    "prompt": "¿Qué resultado tuvo el Tratado de Nankín de 1842?",
+    "options": [
+      "China cedió la isla de Hong Kong al Reino Unido y abrió puertos.",
+      "China se anexionó Japón y Corea.",
+      "Reino Unido devolvió Hong Kong a China en ese mismo año.",
+      "Francia ocupó toda la costa china."
+    ],
+    "explanation": "El tratado puso fin a la primera guerra del Opio en condiciones impuestas a los Qing."
+  },
+  {
+    "id": "imperialismo-1-15",
+    "topic": "imperialismo",
+    "level": 1,
+    "prompt": "¿Qué territorios pasaron a Estados Unidos por el Tratado de París de 1898?",
+    "options": [
+      "Puerto Rico, Guam y Filipinas.",
+      "Cuba, Panamá y Haití.",
+      "Marruecos, Argelia y Túnez.",
+      "Canadá, Terranova y Jamaica."
+    ],
+    "explanation": "España cedió esos tres territorios y renunció a su soberanía sobre Cuba, que tuvo otra trayectoria."
+  },
+  {
+    "id": "imperialismo-1-16",
+    "topic": "imperialismo",
+    "level": 1,
+    "prompt": "¿Qué condición describe mejor el trabajo forzado en economías coloniales?",
+    "options": [
+      "La administración o empresas imponían trabajo mediante coerción.",
+      "Los trabajadores fijaban libremente sus condiciones.",
+      "El trabajo se limitaba a intercambios sin autoridad política.",
+      "Los impuestos no guardaban relación con la organización laboral."
+    ],
+    "explanation": "La violencia, las sanciones o las obligaciones legales podían servir para extraer mano de obra."
+  },
+  {
+    "id": "imperialismo-1-17",
+    "topic": "imperialismo",
+    "level": 1,
+    "prompt": "¿Por qué las fronteras coloniales podían fragmentar comunidades?",
+    "options": [
+      "Algunas se fijaron según negociaciones imperiales ajenas a divisiones locales.",
+      "Cada frontera siguió estrictamente las lenguas de la población.",
+      "Las poblaciones levantaron todas las fronteras mediante elecciones.",
+      "Solo existían fronteras en zonas deshabitadas."
+    ],
+    "explanation": "Los trazados coloniales no coincidían necesariamente con los vínculos políticos o sociales preexistentes."
+  },
+  {
+    "id": "imperialismo-1-18",
+    "topic": "imperialismo",
+    "level": 1,
+    "prompt": "¿Qué cambio ayudó a Japón a convertirse en potencia imperial?",
+    "options": [
+      "La modernización política, militar e industrial de la era Meiji.",
+      "El abandono de su industria y su marina.",
+      "Su anexión por China en 1895.",
+      "El cierre permanente de todos los puertos a partir de 1868."
+    ],
+    "explanation": "La transformación Meiji amplió sus capacidades estatales y militares."
+  },
+  {
+    "id": "imperialismo-1-19",
+    "topic": "imperialismo",
+    "level": 1,
+    "prompt": "¿Qué consecuencia tuvo la guerra ruso-japonesa de 1904–1905?",
+    "options": [
+      "Reforzó la posición japonesa en Corea y el sur de Manchuria.",
+      "Convirtió Japón en un protectorado ruso.",
+      "Restableció el monopolio portugués en China.",
+      "Entregó Corea a Estados Unidos."
+    ],
+    "explanation": "La victoria japonesa alteró el equilibrio en Asia oriental. Japón anexionó Corea en 1910."
+  },
+  {
+    "id": "imperialismo-1-20",
+    "topic": "imperialismo",
+    "level": 1,
+    "prompt": "¿Qué relación refleja una vía férrea que lleva minerales desde el interior hasta un puerto colonial?",
+    "options": [
+      "Infraestructura organizada para facilitar la exportación.",
+      "Mantenimiento de una economía cerrada al exterior.",
+      "Desaparición de la influencia de la metrópoli.",
+      "Prohibición del comercio entre colonia y metrópoli."
+    ],
+    "explanation": "El transporte se adaptaba a menudo a las necesidades de extracción y exportación."
+  },
+  {
+    "id": "imperialismo-2-01",
+    "topic": "imperialismo",
+    "level": 2,
+    "prompt": "Una potencia anuncia derechos sobre una costa, pero no ejerce allí autoridad. ¿Qué principio de Berlín cuestiona esa pretensión?",
+    "options": [
+      "La exigencia de autoridad efectiva en nuevas ocupaciones costeras.",
+      "La devolución obligatoria de todas las colonias.",
+      "La independencia inmediata de las capitales coloniales.",
+      "La neutralidad universal de los océanos."
+    ],
+    "explanation": "Los artículos 34 y 35 trataron la notificación de ocupaciones y la autoridad efectiva."
+  },
+  {
+    "id": "imperialismo-2-02",
+    "topic": "imperialismo",
+    "level": 2,
+    "prompt": "¿Por qué la Conferencia de Berlín no equivale a dibujar todas las fronteras africanas?",
+    "options": [
+      "Fijó reglas, pero muchas fronteras resultaron de tratados, guerras y ocupaciones posteriores.",
+      "Resolvió exclusivamente conflictos en Asia.",
+      "No abordó ningún asunto territorial ni comercial.",
+      "Entregó a un árbitro africano toda decisión posterior."
+    ],
+    "explanation": "Es importante distinguir el marco diplomático de la conquista y delimitación sobre el terreno."
+  },
+  {
+    "id": "imperialismo-2-03",
+    "topic": "imperialismo",
+    "level": 2,
+    "prompt": "El discurso colonial promete progreso, mientras los registros consignan cuotas de caucho, castigos y rehenes. ¿Qué contraste se puede defender?",
+    "options": [
+      "La retórica legitimadora convivió con extracción coercitiva.",
+      "Las cuotas prueban que la población decidía libremente cómo trabajar.",
+      "El discurso oficial invalida los registros administrativos.",
+      "La presencia de comercio demuestra soberanía compartida."
+    ],
+    "explanation": "El caso del Congo permite contrastar justificación pública y prácticas efectivas."
+  },
+  {
+    "id": "imperialismo-2-04",
+    "topic": "imperialismo",
+    "level": 2,
+    "prompt": "¿Por qué la rivalidad imperial no desembocó en guerra entre Francia y Reino Unido en Fachoda?",
+    "options": [
+      "Francia se retiró y ambos Estados reajustaron sus prioridades diplomáticas.",
+      "Ambos carecían de fuerzas en África.",
+      "Un tribunal africano les impuso una federación colonial.",
+      "Francia recibió el control de toda la cuenca del Nilo."
+    ],
+    "explanation": "Los intereses imperiales podían negociarse. En 1904 el acercamiento culminó en la Entente Cordiale."
+  },
+  {
+    "id": "imperialismo-2-05",
+    "topic": "imperialismo",
+    "level": 2,
+    "prompt": "¿Qué muestra que el imperialismo no se limitaba a adquirir colonias formales?",
+    "options": [
+      "La apertura forzada de puertos y las concesiones a potencias en China.",
+      "La anexión seguida de administración directa.",
+      "El traslado de funcionarios a una colonia propia.",
+      "La proclamación oficial de soberanía colonial."
+    ],
+    "explanation": "Los tratados y concesiones podían imponer poder externo sin sustituir el Estado en todo su territorio."
+  },
+  {
+    "id": "imperialismo-2-06",
+    "topic": "imperialismo",
+    "level": 2,
+    "prompt": "¿Qué distinción permite comparar el Raj y la India británica anterior a 1858?",
+    "options": [
+      "Administración directa de la Corona y gobierno de una compañía con poderes políticos.",
+      "Sufragio universal y ausencia de representación colonial.",
+      "Independencia plena y anexión por Francia.",
+      "Gobierno japonés y gobierno neerlandés."
+    ],
+    "explanation": "La revuelta de 1857 precedió al traslado de competencias de la Compañía a la Corona."
+  },
+  {
+    "id": "imperialismo-2-07",
+    "topic": "imperialismo",
+    "level": 2,
+    "prompt": "¿Qué demuestra mejor la coexistencia de fines estratégicos y económicos?",
+    "options": [
+      "Controlar pasos marítimos clave para asegurar comercio y movilidad naval.",
+      "Elegir enclaves sin rutas, puertos ni conexiones comerciales.",
+      "Cerrar rutas comerciales para eliminar toda rivalidad económica.",
+      "Renunciar a proteger comunicaciones entre territorios."
+    ],
+    "explanation": "Suez podía importar tanto para las redes comerciales como para el despliegue imperial."
+  },
+  {
+    "id": "imperialismo-2-08",
+    "topic": "imperialismo",
+    "level": 2,
+    "prompt": "¿Cómo se interpreta con más precisión Adua dentro de la expansión europea?",
+    "options": [
+      "La capacidad africana de movilización y diplomacia podía alterar la expansión.",
+      "La tecnología europea hacía imposible cualquier victoria africana.",
+      "Etiopía venció porque todas las potencias renunciaron a intervenir en África.",
+      "Adua terminó con todas las colonias italianas."
+    ],
+    "explanation": "La victoria etíope cuestiona una explicación que trate la conquista como inevitable."
+  },
+  {
+    "id": "imperialismo-2-09",
+    "topic": "imperialismo",
+    "level": 2,
+    "prompt": "¿Qué expresa la denuncia de los tratados desiguales en China?",
+    "options": [
+      "La firma formal de un tratado no excluye que sus condiciones sean impuestas.",
+      "La firma acredita que ambas partes negociaron en igualdad.",
+      "La desigualdad consistía en que China administraba Europa.",
+      "Los tratados eliminaron la presencia militar extranjera."
+    ],
+    "explanation": "La presión militar podía producir acuerdos jurídicos con beneficios asimétricos."
+  },
+  {
+    "id": "imperialismo-2-10",
+    "topic": "imperialismo",
+    "level": 2,
+    "prompt": "¿Qué diferencia a Cuba de Filipinas tras la guerra de 1898?",
+    "options": [
+      "España renunció a Cuba y cedió Filipinas a Estados Unidos.",
+      "España cedió ambas como estados federados estadounidenses.",
+      "Cuba quedó bajo España, mientras Filipinas pasó a Japón.",
+      "Ambas quedaron libres de intervención exterior inmediata."
+    ],
+    "explanation": "Cuba sufrió ocupación estadounidense y limitaciones tras la independencia. Filipinas quedó bajo dominio estadounidense."
+  },
+  {
+    "id": "imperialismo-2-11",
+    "topic": "imperialismo",
+    "level": 2,
+    "prompt": "¿Por qué la competencia en Marruecos elevó la tensión entre potencias antes de 1914?",
+    "options": [
+      "Alemania disputó el avance francés y puso a prueba sus apoyos diplomáticos.",
+      "Fue una guerra de independencia entre Reino Unido y Estados Unidos.",
+      "Deshizo la unificación alemana en 1905.",
+      "Trasladó a Marruecos todas las disputas de los Balcanes."
+    ],
+    "explanation": "Las crisis marroquíes revelaron la rivalidad franco-alemana y tendieron a reforzar la cooperación franco-británica."
+  },
+  {
+    "id": "imperialismo-2-12",
+    "topic": "imperialismo",
+    "level": 2,
+    "prompt": "¿Qué prueba permitiría evaluar si una colonia sirvió como mercado cautivo?",
+    "options": [
+      "Aranceles, procedencia de las importaciones y comercio antes y después de la ocupación.",
+      "Únicamente el número de banderas en la capital.",
+      "Solo los discursos de los misioneros.",
+      "Un mapa sin indicaciones aduaneras ni comerciales."
+    ],
+    "explanation": "La hipótesis requiere comprobar si las reglas efectivamente canalizaron compras hacia la metrópoli."
+  },
+  {
+    "id": "imperialismo-2-13",
+    "topic": "imperialismo",
+    "level": 2,
+    "prompt": "En un territorio se mantiene a jefes locales para recaudar bajo órdenes coloniales. ¿Qué modalidad ilustra?",
+    "options": [
+      "Gobierno indirecto mediante intermediarios.",
+      "Independencia fiscal plena.",
+      "Administración sin subordinación a la metrópoli.",
+      "Cesión de soberanía de la metrópoli al territorio."
+    ],
+    "explanation": "Usar instituciones locales puede reducir costes de administración sin renunciar al control."
+  },
+  {
+    "id": "imperialismo-2-14",
+    "topic": "imperialismo",
+    "level": 2,
+    "prompt": "¿Cómo compararías mejor el imperialismo japonés y el europeo de fin de siglo?",
+    "options": [
+      "Buscando similitudes en la coerción y diferencias de contexto y escala.",
+      "Suponiendo que solo las potencias europeas podían ejercer dominio.",
+      "Ignorando Corea porque no se encuentra en África.",
+      "Suponiendo que toda anexión tenía exactamente las mismas causas."
+    ],
+    "explanation": "La comparación permite distinguir mecanismos comunes y trayectorias regionales."
+  },
+  {
+    "id": "imperialismo-2-15",
+    "topic": "imperialismo",
+    "level": 2,
+    "prompt": "¿Qué indica que una colonia exporte más tras la conquista, si también aumentan las expropiaciones?",
+    "options": [
+      "Más exportaciones pueden coexistir con costes graves para la población.",
+      "Las exportaciones por sí solas demuestran mejora para cada hogar.",
+      "El crecimiento comercial prueba ausencia de coerción.",
+      "No puede haber expropiaciones cuando crece el comercio."
+    ],
+    "explanation": "Los agregados de exportación dicen poco sobre el reparto de beneficios o el acceso a la tierra."
+  },
+  {
+    "id": "imperialismo-2-16",
+    "topic": "imperialismo",
+    "level": 2,
+    "prompt": "¿Qué diferencia la justificación racial del motivo logístico en la expansión colonial?",
+    "options": [
+      "Una pretende legitimar la dominación y el otro explica cómo sostener rutas o bases.",
+      "Ambos son simplemente datos de producción industrial.",
+      "El motivo logístico afirma la inferioridad biológica de otras poblaciones.",
+      "La justificación racial es una medida de distancia marítima."
+    ],
+    "explanation": "Conviene separar qué se alegaba, qué se buscaba y qué hacía posible la conquista."
+  },
+  {
+    "id": "imperialismo-2-17",
+    "topic": "imperialismo",
+    "level": 2,
+    "prompt": "¿Qué revela la resistencia filipina tras la cesión española a Estados Unidos?",
+    "options": [
+      "Los actores locales tenían proyectos propios que la cesión ignoró.",
+      "La aceptación local de la nueva soberanía fue unánime.",
+      "Filipinas fue cedida tras un referéndum de independencia.",
+      "La guerra hispano-estadounidense eliminó todo conflicto en las islas."
+    ],
+    "explanation": "La guerra filipino-estadounidense muestra la pugna entre soberanía reclamada e imposición imperial."
+  },
+  {
+    "id": "imperialismo-2-18",
+    "topic": "imperialismo",
+    "level": 2,
+    "prompt": "Tras una ruta ferroviaria colonial prosperan puertos, pero muchas aldeas quedan desconectadas. ¿Qué hipótesis merece comprobarse?",
+    "options": [
+      "El trazado priorizó nodos de exportación frente a la conectividad interna.",
+      "El ferrocarril unió a todas las poblaciones por igual.",
+      "El trazado se explica solo por preferencias de cada aldea.",
+      "El puerto perdió necesariamente actividad."
+    ],
+    "explanation": "El patrón de conexiones ofrece indicios sobre quién fijó las prioridades."
+  },
+  {
+    "id": "imperialismo-2-19",
+    "topic": "imperialismo",
+    "level": 2,
+    "prompt": "¿Cuál es una explicación mejor fundada de la expansión tardía del siglo XIX?",
+    "options": [
+      "Convergieron capacidades industriales, rivalidad política e intereses económicos variables.",
+      "En todos los casos hubo una causa económica idéntica.",
+      "La competencia desapareció en cuanto comenzó la expansión.",
+      "Solo se ocupaban lugares sin habitantes."
+    ],
+    "explanation": "La combinación concreta varió entre potencias, territorios y momentos."
+  },
+  {
+    "id": "imperialismo-2-20",
+    "topic": "imperialismo",
+    "level": 2,
+    "prompt": "¿Qué efecto tenían las concesiones extraterritoriales en ciertos puertos chinos?",
+    "options": [
+      "Limitaban partes de la soberanía china al dar privilegios jurídicos a extranjeros.",
+      "Transferían automáticamente toda China a un solo Estado.",
+      "Convertían las aduanas europeas en oficinas chinas.",
+      "Abolían cualquier privilegio legal exterior."
+    ],
+    "explanation": "La extraterritorialidad podía sustraer a ciertos extranjeros de la jurisdicción ordinaria local."
+  },
+  {
+    "id": "imperialismo-3-01",
+    "topic": "imperialismo",
+    "level": 3,
+    "prompt": "Quieres comprobar que una frontera colonial dividió una comunidad. ¿Cuál es la estrategia de investigación más sólida?",
+    "options": [
+      "Cruzar mapas del trazado, movilidad previa, testimonios locales y archivos de negociación.",
+      "Leer solo el mapa europeo más reciente.",
+      "Dar por hecho que todo grupo anterior vivía en un territorio fijo.",
+      "Usar un discurso imperial como prueba suficiente de la vida local."
+    ],
+    "explanation": "La triangulación distingue fronteras impuestas, identidades cambiantes y efectos observables."
+  },
+  {
+    "id": "imperialismo-3-02",
+    "topic": "imperialismo",
+    "level": 3,
+    "prompt": "¿Cómo distinguirías el imperialismo informal de una apertura económica pactada?",
+    "options": [
+      "Buscando coerción, desigualdad jurídica y capacidad de imponer decisiones.",
+      "Calculando únicamente cuánto creció el comercio.",
+      "Contando el número de comerciantes residentes sin más contexto.",
+      "Clasificando como imperial toda importación extranjera."
+    ],
+    "explanation": "Lo relevante es cómo se obtienen las ventajas y qué margen de decisión conserva el otro Estado."
+  },
+  {
+    "id": "imperialismo-3-03",
+    "topic": "imperialismo",
+    "level": 3,
+    "prompt": "Una empresa colonial anticipa grandes beneficios, pero el Estado asume seguridad y deuda. ¿Qué debe medir una evaluación fiscal?",
+    "options": [
+      "Beneficios privados y costes públicos por separado.",
+      "Solo beneficios de los accionistas.",
+      "Solo el precio de los productos en la capital.",
+      "Los kilómetros de costa sin datos presupuestarios."
+    ],
+    "explanation": "Los actores podían ganar individualmente incluso si el balance para el erario era negativo."
+  },
+  {
+    "id": "imperialismo-3-04",
+    "topic": "imperialismo",
+    "level": 3,
+    "prompt": "Dos colonias usaron intermediarios, pero una inventó nuevas jefaturas. ¿Qué problema plantea para la etiqueta «gobierno indirecto»?",
+    "options": [
+      "La misma etiqueta puede ocultar grados distintos de reconstrucción institucional.",
+      "Toda autoridad local es necesariamente idéntica antes y después.",
+      "Solo el gobierno directo transforma las instituciones.",
+      "No se pueden comparar casos con diferencias locales."
+    ],
+    "explanation": "Hay que estudiar qué órganos se conservan, cuáles se crean y a quién rinden cuentas."
+  },
+  {
+    "id": "imperialismo-3-05",
+    "topic": "imperialismo",
+    "level": 3,
+    "prompt": "¿Qué precaución exige usar la categoría «etnia» de un censo colonial como dato histórico?",
+    "options": [
+      "Examinar quién fijó las categorías y qué identidades móviles quedaron fuera.",
+      "Suponer que toda categoría administrativa reproduce una identidad antigua e invariable.",
+      "Descartar que clasificar afecte a la vida de las personas.",
+      "Tomar el recuento como prueba de que existían fronteras estatales idénticas."
+    ],
+    "explanation": "Los censos ordenaban poblaciones y podían consolidar clasificaciones antes más fluidas."
+  },
+  {
+    "id": "imperialismo-3-06",
+    "topic": "imperialismo",
+    "level": 3,
+    "prompt": "¿Qué evidencia separaría mejor una causa previa de una justificación posterior a una conquista?",
+    "options": [
+      "Correspondencia interna anterior, decisiones presupuestarias y secuencia de operaciones.",
+      "Memorias publicadas décadas después como prueba exclusiva.",
+      "La celebración del aniversario de la conquista.",
+      "El lenguaje de un manual editado al final del imperio."
+    ],
+    "explanation": "El orden temporal y el contraste de fuentes ayudan a evitar atribuir el motivo retrospectivo a la decisión inicial."
+  },
+  {
+    "id": "imperialismo-3-07",
+    "topic": "imperialismo",
+    "level": 3,
+    "prompt": "¿Por qué una comparación de colonias debe incluir casos que no prosperaron comercialmente?",
+    "options": [
+      "Para evitar seleccionar solo casos que parecen confirmar la tesis económica.",
+      "Porque los territorios rentables no admiten investigación histórica.",
+      "Para probar que ningún empresario tuvo intereses coloniales.",
+      "Para sustituir cualquier explicación por un promedio simple."
+    ],
+    "explanation": "Los casos negativos permiten evaluar el alcance de una hipótesis y considerar motivos alternativos."
+  },
+  {
+    "id": "imperialismo-3-08",
+    "topic": "imperialismo",
+    "level": 3,
+    "prompt": "Una fuente diplomática dice «ocupación efectiva». ¿Por qué conviene delimitar su alcance original?",
+    "options": [
+      "Las reglas de Berlín sobre nuevas ocupaciones se formularon para las costas y tuvieron usos posteriores más amplios.",
+      "La expresión designaba en 1885 todas las fronteras ya dibujadas del interior.",
+      "El Acta obligó a devolver los territorios anteriores a 1884.",
+      "La expresión concedía automáticamente soberanía en cualquier región."
+    ],
+    "explanation": "Hay que separar el ámbito del texto y sus interpretaciones en la práctica posterior."
+  },
+  {
+    "id": "imperialismo-3-09",
+    "topic": "imperialismo",
+    "level": 3,
+    "prompt": "¿Qué método permite evaluar si ciertas líneas férreas crearon enclaves extractivos?",
+    "options": [
+      "Comparar trazados, composición de cargas, conexiones internas y contratos de inversión.",
+      "Tomar la inauguración como medida suficiente de desarrollo general.",
+      "Medir solo la longitud nacional de vías en un año posterior.",
+      "Dar por hecho que toda vía tuvo el mismo efecto en todas sus estaciones."
+    ],
+    "explanation": "El análisis de la red y de sus flujos distingue integración regional y transporte orientado a exportar."
+  },
+  {
+    "id": "imperialismo-3-10",
+    "topic": "imperialismo",
+    "level": 3,
+    "prompt": "¿Qué objeción limita la tesis de que el exceso de capital explica toda anexión?",
+    "options": [
+      "La inversión exterior también fluía a países independientes y no todas las colonias atrajeron capital.",
+      "La exportación de capital era imposible antes de 1914.",
+      "Los gobiernos europeos prohibieron financiar colonias.",
+      "Las anexiones fueron siempre posteriores a 1918."
+    ],
+    "explanation": "Un motivo económico general no basta para explicar por qué unas inversiones llevaron a control formal y otras no."
+  },
+  {
+    "id": "imperialismo-3-11",
+    "topic": "imperialismo",
+    "level": 3,
+    "prompt": "¿Qué demuestra una serie de precios que sube en la metrópoli antes de una conquista?",
+    "options": [
+      "Un incentivo plausible que debe contrastarse con mecanismos y decisiones.",
+      "Que el cambio de precios fue causa única suficiente.",
+      "Que la población colonizada recibió los beneficios.",
+      "Que ninguna razón militar pudo existir."
+    ],
+    "explanation": "La coincidencia temporal orienta la investigación, pero no identifica por sí sola el mecanismo causal."
+  },
+  {
+    "id": "imperialismo-3-12",
+    "topic": "imperialismo",
+    "level": 3,
+    "prompt": "¿Cómo integrarías agencia africana en el estudio de un tratado colonial?",
+    "options": [
+      "Reconstituir objetivos locales, traducciones, relaciones de fuerza y respuestas posteriores.",
+      "Tratar las firmas como prueba de comprensión idéntica por todos.",
+      "Sustituir toda fuente local por informes de la metrópoli.",
+      "Asumir que negociar implica renunciar voluntariamente a toda soberanía."
+    ],
+    "explanation": "Los actores locales negociaron bajo condiciones desiguales y podían interpretar de otra forma el acuerdo."
+  },
+  {
+    "id": "imperialismo-3-13",
+    "topic": "imperialismo",
+    "level": 3,
+    "prompt": "Una serie colonial registra pocos incidentes. ¿Qué contraste probaría mejor si omitió resistencia cotidiana?",
+    "options": [
+      "Testimonios, expedientes laborales y cambios de residencia o producción.",
+      "Solo el prólogo del informe que contiene la serie.",
+      "El tamaño de la tipografía en los mapas.",
+      "Un recuento exclusivo de batallas entre ejércitos regulares."
+    ],
+    "explanation": "Huidas, demoras o rechazo de impuestos pueden dejar huellas fuera de informes militares."
+  },
+  {
+    "id": "imperialismo-3-14",
+    "topic": "imperialismo",
+    "level": 3,
+    "prompt": "¿Qué aporta analizar tanto las firmas del Tratado de Portsmouth como las reacciones en Corea?",
+    "options": [
+      "Distinguir un arreglo entre potencias de las consecuencias para soberanías no representadas.",
+      "Demostrar que todas las poblaciones afectadas firmaron el tratado.",
+      "Identificar un traspaso de soberanía coreana directa a Rusia.",
+      "Tomar la firma como prueba de consenso local."
+    ],
+    "explanation": "Rusia y Japón negociaron un acuerdo que afectó a Corea sin darle una voz equivalente."
+  },
+  {
+    "id": "imperialismo-3-15",
+    "topic": "imperialismo",
+    "level": 3,
+    "prompt": "¿Qué lectura del lenguaje «libre comercio» del Acta de Berlín evita un falso dilema?",
+    "options": [
+      "Apertura comercial entre potencias y dominio colonial podían coexistir.",
+      "Libre comercio implica ausencia de coerción en todos los planos.",
+      "Toda coerción colonial hacía imposible cualquier intercambio privado.",
+      "Una cláusula comercial garantizaba soberanía africana plena."
+    ],
+    "explanation": "Las reglas de acceso para comerciantes y la autonomía de los pueblos pertenecen a planos distintos."
+  },
+  {
+    "id": "imperialismo-3-16",
+    "topic": "imperialismo",
+    "level": 3,
+    "prompt": "¿Cómo distinguir efectos del dominio colonial y de tendencias globales en un puerto?",
+    "options": [
+      "Comparar antes y después con puertos similares que siguieron otra trayectoria.",
+      "Atribuir todo cambio posterior automáticamente a la conquista.",
+      "Ignorar los precios y la navegación del mismo periodo.",
+      "Usar solo un dato de población al final del periodo."
+    ],
+    "explanation": "Una comparación ayuda a separar el cambio asociado al dominio de perturbaciones compartidas."
+  },
+  {
+    "id": "imperialismo-3-17",
+    "topic": "imperialismo",
+    "level": 3,
+    "prompt": "¿Cuál describe mejor una concesión extranjera en un Estado que sigue siendo soberano formalmente?",
+    "options": [
+      "Una excepción localizada de jurisdicción o administración que fragmenta el control efectivo.",
+      "La abolición instantánea de todas las instituciones nacionales.",
+      "Un acuerdo sin posibles costes de soberanía.",
+      "La anexión total por cada potencia concesionaria."
+    ],
+    "explanation": "El soberano formal podía conservar competencias en el resto del territorio y perderlas parcialmente en zonas específicas."
+  },
+  {
+    "id": "imperialismo-3-18",
+    "topic": "imperialismo",
+    "level": 3,
+    "prompt": "Si el informe de un misionero y el de un funcionario difieren sobre violencia, ¿qué evaluación es más sólida?",
+    "options": [
+      "Examinar acceso a los hechos, incentivos, destinatarios y corroboración independiente.",
+      "Elegir el informe aplicando solo la nacionalidad del autor.",
+      "Descartar el informe más antiguo por definición.",
+      "Contar palabras y confiar en el texto más largo."
+    ],
+    "explanation": "La crítica de fuentes valora condiciones de producción y posibilidad de contrastar cada afirmación."
+  },
+  {
+    "id": "imperialismo-3-19",
+    "topic": "imperialismo",
+    "level": 3,
+    "prompt": "¿Por qué comparar distintos imperios usando «población colonial» requiere cautela?",
+    "options": [
+      "Las categorías de súbdito, ciudadano y protegido podían abarcar derechos y obligaciones distintos.",
+      "Todos los imperios daban idénticos derechos a residentes y funcionarios.",
+      "Los censos coloniales nunca distinguían estatutos.",
+      "El tamaño de la población determina por sí solo sus derechos."
+    ],
+    "explanation": "La misma cifra puede agregar situaciones legales y políticas muy diferentes."
+  },
+  {
+    "id": "imperialismo-3-20",
+    "topic": "imperialismo",
+    "level": 3,
+    "prompt": "¿Qué diseño de estudio examina si el trabajo forzado produjo beneficios para un sector exportador?",
+    "options": [
+      "Cruzar ingresos y costes empresariales con registros de coerción y remuneración y comparar etapas.",
+      "Medir únicamente el área total del territorio.",
+      "Anticipar que todo crecimiento se debe a trabajo libre.",
+      "Releer una proclama empresarial sin contrastar cuentas."
+    ],
+    "explanation": "La conexión entre coerción, reducción de costes y extracción de excedente debe probarse con fuentes distintas."
+  },
+  {
+    "id": "guerra-1-01",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿Qué acontecimiento actuó como detonante en 1914?",
+    "options": [
+      "El asesinato del archiduque Francisco Fernando en Sarajevo.",
+      "La firma del Tratado de Versalles.",
+      "La entrada de Estados Unidos en la guerra.",
+      "La ocupación francesa del Ruhr."
+    ],
+    "explanation": "El atentado abrió la crisis de julio. Las rivalidades y alianzas eran anteriores."
+  },
+  {
+    "id": "guerra-1-02",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿Qué Estado declaró la guerra a Serbia el 28 de julio de 1914?",
+    "options": [
+      "Austria-Hungría.",
+      "Reino Unido.",
+      "Italia.",
+      "El Imperio otomano."
+    ],
+    "explanation": "La declaración austrohúngara siguió al ultimátum enviado a Serbia."
+  },
+  {
+    "id": "guerra-1-03",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿Qué países se asocian con la Triple Entente de antes de la guerra?",
+    "options": [
+      "Francia, Reino Unido y Rusia.",
+      "Alemania, Austria-Hungría e Italia.",
+      "Reino Unido, Italia y Alemania.",
+      "Francia, Serbia y el Imperio otomano."
+    ],
+    "explanation": "La Entente se formó mediante acercamientos y acuerdos, sin ser una copia de la Triple Alianza."
+  },
+  {
+    "id": "guerra-1-04",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿Qué potencias formaban inicialmente la Triple Alianza de 1882?",
+    "options": [
+      "Alemania, Austria-Hungría e Italia.",
+      "Francia, Rusia y Reino Unido.",
+      "Italia, Francia y Rusia.",
+      "Alemania, Bulgaria y el Imperio otomano."
+    ],
+    "explanation": "Italia se mantuvo neutral en 1914 y se unió a los aliados en 1915."
+  },
+  {
+    "id": "guerra-1-05",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿Por qué las trincheras se extendieron en el frente occidental?",
+    "options": [
+      "El fuego de ametralladoras y artillería favoreció la defensa de posiciones.",
+      "La mayoría de los combates se libraba en alta mar.",
+      "Los dos ejércitos habían acordado evitar el contacto.",
+      "La defensa a pie se prohibió en 1914."
+    ],
+    "explanation": "Tras el fracaso de una victoria rápida, cavar posiciones reducía la exposición al fuego."
+  },
+  {
+    "id": "guerra-1-06",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿Qué batalla de 1914 frenó la ofensiva alemana hacia París?",
+    "options": [
+      "Primera batalla del Marne.",
+      "Verdún.",
+      "Segunda batalla de Ypres.",
+      "Batalla de Caporetto."
+    ],
+    "explanation": "La contraofensiva franco-británica en el Marne frenó el avance alemán en septiembre."
+  },
+  {
+    "id": "guerra-1-07",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿Qué dos batallas de 1916 ejemplifican el desgaste en el frente occidental?",
+    "options": [
+      "Verdún y el Somme.",
+      "El Marne y Tannenberg.",
+      "Gallípoli y Caporetto.",
+      "Jutlandia y Tannenberg."
+    ],
+    "explanation": "Verdún y el Somme exigieron grandes recursos y causaron enormes bajas."
+  },
+  {
+    "id": "guerra-1-08",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿Qué significó el armisticio del 11 de noviembre de 1918?",
+    "options": [
+      "Cesaron los combates entre Alemania y los aliados, antes del tratado de paz.",
+      "Se firmó ese mismo día el Tratado de Versalles.",
+      "Estados Unidos declaró la guerra a Alemania.",
+      "Comenzó la ofensiva alemana del Marne de 1914."
+    ],
+    "explanation": "El armisticio suspendió las hostilidades. Versalles se firmó en 1919."
+  },
+  {
+    "id": "guerra-1-09",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿Qué Estado salió de la guerra mediante el tratado de Brest-Litovsk?",
+    "options": [
+      "La Rusia soviética.",
+      "Francia.",
+      "Estados Unidos.",
+      "Reino Unido."
+    ],
+    "explanation": "El gobierno bolchevique firmó la paz con las potencias centrales en marzo de 1918."
+  },
+  {
+    "id": "guerra-1-10",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿En qué año entró Estados Unidos en la Primera Guerra Mundial?",
+    "options": [
+      "1917.",
+      "1914.",
+      "1915.",
+      "1919."
+    ],
+    "explanation": "La entrada en abril de 1917 siguió a la reanudación alemana de la guerra submarina sin restricciones."
+  },
+  {
+    "id": "guerra-1-11",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿Qué mantuvo oficialmente España durante la Primera Guerra Mundial?",
+    "options": [
+      "La neutralidad.",
+      "Una alianza militar con Alemania.",
+      "Una alianza militar con Francia.",
+      "La ocupación de territorios italianos."
+    ],
+    "explanation": "España se declaró neutral, aunque la guerra afectó a su economía y a sus debates internos."
+  },
+  {
+    "id": "guerra-1-12",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿Qué significa «guerra total» en este contexto?",
+    "options": [
+      "Movilizar también la economía y a la población civil para sostener el combate.",
+      "Pelear solo de noche en el frente.",
+      "Excluir toda intervención estatal en la economía.",
+      "Usar únicamente tropas profesionales."
+    ],
+    "explanation": "Industria, trabajo, suministros y opinión pública adquirieron importancia bélica."
+  },
+  {
+    "id": "guerra-1-13",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿Con qué potencia firmaron los aliados el Tratado de Versalles de 1919?",
+    "options": [
+      "Alemania.",
+      "Austria.",
+      "Hungría.",
+      "El Imperio otomano."
+    ],
+    "explanation": "Versalles reguló la paz con Alemania. Hubo otros tratados para las demás potencias derrotadas."
+  },
+  {
+    "id": "guerra-1-14",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿Para qué se creó la Sociedad de Naciones?",
+    "options": [
+      "Para intentar resolver disputas internacionales y prevenir nuevas guerras.",
+      "Para organizar la expansión colonial alemana.",
+      "Para dirigir las operaciones militares durante 1914.",
+      "Para recaudar un impuesto mundial obligatorio."
+    ],
+    "explanation": "Se estableció tras la guerra como un proyecto de cooperación y seguridad colectiva."
+  },
+  {
+    "id": "guerra-1-15",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿Qué objetivo perseguían los aliados al atacar los Dardanelos en 1915?",
+    "options": [
+      "Abrir una vía marítima hacia Rusia y presionar al Imperio otomano.",
+      "Ocupar el canal de Panamá.",
+      "Reabrir el comercio con Alemania por el Baltico.",
+      "Tomar el control del estrecho de Gibraltar."
+    ],
+    "explanation": "La operación de Gallípoli fracasó y las fuerzas aliadas acabaron evacuando."
+  },
+  {
+    "id": "guerra-1-16",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿Qué efecto perseguía la guerra submarina alemana contra mercantes?",
+    "options": [
+      "Dificultar los suministros que llegaban al Reino Unido y sus aliados.",
+      "Facilitar la navegación neutral en el Atlántico.",
+      "Controlar las trincheras belgas desde el aire.",
+      "Reforzar el comercio británico con Estados Unidos."
+    ],
+    "explanation": "Es una forma de atacar la capacidad enemiga de sostener la guerra."
+  },
+  {
+    "id": "guerra-1-17",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿Qué muestra mejor que la guerra fue mundial desde el principio?",
+    "options": [
+      "Participaron imperios con tropas y combates en varios continentes.",
+      "Solo hubo tropas europeas hasta después de 1919.",
+      "Cada frente europeo estaba aislado de otros territorios.",
+      "Las colonias de todos los beligerantes fueron declaradas neutrales."
+    ],
+    "explanation": "El conflicto se extendió a África, Asia y el Pacífico y movilizó recursos de los imperios."
+  },
+  {
+    "id": "guerra-1-18",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿Por qué muchos gobiernos difundían carteles de guerra?",
+    "options": [
+      "Para fomentar el reclutamiento, la financiación o el apoyo civil.",
+      "Para permitir al enemigo conocer objetivos militares secretos.",
+      "Para sustituir cualquier comunicación pública por votaciones.",
+      "Para separar por completo sociedad y ejército."
+    ],
+    "explanation": "La propaganda buscaba influir sobre conductas y percepciones."
+  },
+  {
+    "id": "guerra-1-19",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿Qué imperio se disolvió y dio paso a Estados como Austria y Hungría separados?",
+    "options": [
+      "El austrohúngaro.",
+      "El británico.",
+      "El francés.",
+      "El japonés."
+    ],
+    "explanation": "El derrumbe de Austria-Hungría abrió paso a varios Estados y cambios de frontera."
+  },
+  {
+    "id": "guerra-1-20",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿Qué efecto tuvo la guerra en el empleo femenino de algunos países beligerantes?",
+    "options": [
+      "Muchas mujeres ocuparon empleos industriales y de servicios vinculados a la guerra.",
+      "Todos los países prohibieron el trabajo femenino remunerado.",
+      "La guerra produjo inmediatamente igualdad laboral en todos los sectores.",
+      "Las mujeres solo participaron como combatientes regulares."
+    ],
+    "explanation": "El acceso a ciertos puestos creció, aunque los efectos y su duración variaron."
+  },
+  {
+    "id": "guerra-2-01",
+    "topic": "guerra",
+    "level": 2,
+    "prompt": "¿Qué formulación distingue bien detonante y causas de fondo?",
+    "options": [
+      "Sarajevo abrió una crisis sobre rivalidades y decisiones previas.",
+      "Sarajevo causó por sí solo todos los tratados militares anteriores.",
+      "El imperialismo explica por sí solo la fecha de cada declaración.",
+      "Las causas de fondo surgieron únicamente tras el armisticio."
+    ],
+    "explanation": "Ni el atentado ni las tensiones previas aseguran por sí solos que una guerra empezara de ese modo."
+  },
+  {
+    "id": "guerra-2-02",
+    "topic": "guerra",
+    "level": 2,
+    "prompt": "¿Qué revela la conducta de Italia entre 1914 y 1915 sobre las alianzas?",
+    "options": [
+      "Los gobiernos interpretaron compromisos y actuaron según sus intereses.",
+      "La Triple Alianza obligó automáticamente a Italia a combatir con Alemania.",
+      "Los aliados no negociaron concesiones territoriales.",
+      "Italia salió de la guerra antes de que comenzara."
+    ],
+    "explanation": "Italia permaneció neutral y, tras negociar con los aliados, combatió en su bando."
+  },
+  {
+    "id": "guerra-2-03",
+    "topic": "guerra",
+    "level": 2,
+    "prompt": "¿Qué conexión tuvo la invasión de Bélgica con la entrada británica?",
+    "options": [
+      "La violación de la neutralidad belga influyó junto con intereses estratégicos británicos.",
+      "Bélgica declaró la guerra al Reino Unido para proteger Alemania.",
+      "El Reino Unido entró en guerra un año antes de la invasión.",
+      "Bélgica era miembro de la Triple Alianza."
+    ],
+    "explanation": "La neutralidad belga y el equilibrio en el continente pesaron en la decisión."
+  },
+  {
+    "id": "guerra-2-04",
+    "topic": "guerra",
+    "level": 2,
+    "prompt": "¿Por qué no se describe todo el conflicto como una guerra de trincheras inmóvil?",
+    "options": [
+      "Hubo fases de movimiento y frentes orientales y extraeuropeos con otras dinámicas.",
+      "Solo se utilizaron trincheras en el mar.",
+      "La fase de posiciones comenzó después de 1918.",
+      "El frente occidental no tuvo fortificaciones."
+    ],
+    "explanation": "La descripción funciona para gran parte del frente occidental, pero admite diferencias espaciales y temporales."
+  },
+  {
+    "id": "guerra-2-05",
+    "topic": "guerra",
+    "level": 2,
+    "prompt": "¿Qué diferencia una estrategia de desgaste de una de ruptura rápida?",
+    "options": [
+      "Busca debilitar al adversario sostenidamente, aunque los avances territoriales sean pequeños.",
+      "Abandona por completo el uso de recursos industriales.",
+      "Requiere que ambas partes reduzcan inmediatamente sus bajas.",
+      "Se mide solo por la distancia recorrida el primer día."
+    ],
+    "explanation": "La capacidad de reponer tropas, suministros y material resulta central en el desgaste."
+  },
+  {
+    "id": "guerra-2-06",
+    "topic": "guerra",
+    "level": 2,
+    "prompt": "¿Cómo se relacionan los convoyes y la guerra submarina?",
+    "options": [
+      "Agrupar mercantes con escolta redujo su exposición a submarinos.",
+      "Los convoyes disolvían toda protección y aislaban a los mercantes.",
+      "Los convoyes enviaban submarinos por el interior de las trincheras.",
+      "Cambiar la navegación no afectaba al abastecimiento."
+    ],
+    "explanation": "La escolta y la coordinación ayudaron a contener las pérdidas de transporte."
+  },
+  {
+    "id": "guerra-2-07",
+    "topic": "guerra",
+    "level": 2,
+    "prompt": "¿Qué relación estableces entre bloqueo naval británico y frente interior alemán?",
+    "options": [
+      "Limitar importaciones podía agravar escasez y tensiones civiles.",
+      "El bloqueo consistía únicamente en tomar trincheras fronterizas.",
+      "La falta de importaciones no afectaba al consumo civil.",
+      "El bloqueo tenía como único objetivo proteger a los submarinos alemanes."
+    ],
+    "explanation": "La guerra económica conectó rutas marítimas, producción y consumo doméstico."
+  },
+  {
+    "id": "guerra-2-08",
+    "topic": "guerra",
+    "level": 2,
+    "prompt": "¿Qué cambió en 1918 tras la salida rusa?",
+    "options": [
+      "Alemania pudo trasladar tropas al oeste, pero no logró una victoria decisiva.",
+      "El frente occidental quedó sin tropas alemanas inmediatamente.",
+      "Estados Unidos se retiró al mismo tiempo.",
+      "La salida rusa obligó a Francia a firmar la paz por separado."
+    ],
+    "explanation": "La oportunidad alemana fue temporal y las ofensivas de primavera no decidieron la guerra."
+  },
+  {
+    "id": "guerra-2-09",
+    "topic": "guerra",
+    "level": 2,
+    "prompt": "¿Por qué el peso de Estados Unidos en 1918 no se explica solo por su declaración de 1917?",
+    "options": [
+      "El despliegue masivo de tropas y material tomó tiempo.",
+      "Estados Unidos ya combatía en Europa desde agosto de 1914.",
+      "Su único papel fue redactar el armisticio.",
+      "La declaración produjo la rendición alemana inmediata."
+    ],
+    "explanation": "La decisión política y su efecto militar tienen calendarios distintos."
+  },
+  {
+    "id": "guerra-2-10",
+    "topic": "guerra",
+    "level": 2,
+    "prompt": "¿Qué combinación conecta mejor el frente con la economía civil?",
+    "options": [
+      "Reconversión de fábricas, racionamiento y deuda de guerra.",
+      "Disminución obligatoria de toda fabricación militar y cancelación de impuestos.",
+      "Estabilización de precios por abandono de compras estatales.",
+      "Aislamiento permanente entre gobierno y producción."
+    ],
+    "explanation": "La escasez y la demanda bélica obligaron a reasignar trabajo, producción y crédito."
+  },
+  {
+    "id": "guerra-2-11",
+    "topic": "guerra",
+    "level": 2,
+    "prompt": "¿Qué demuestra el uso de tropas coloniales sobre la guerra total?",
+    "options": [
+      "La movilización dependió de recursos y personas de fuera de Europa.",
+      "La guerra debilitó de inmediato cualquier jerarquía dentro de los ejércitos.",
+      "Solo participaron ciudadanos con iguales derechos políticos.",
+      "La movilización siempre fue voluntaria y uniforme."
+    ],
+    "explanation": "Los imperios reclutaron soldados y trabajadores bajo condiciones diferentes."
+  },
+  {
+    "id": "guerra-2-12",
+    "topic": "guerra",
+    "level": 2,
+    "prompt": "¿Por qué la neutralidad española pudo coexistir con conflictos sociales?",
+    "options": [
+      "La exportación benefició a ciertos sectores mientras subían precios y tensiones.",
+      "La neutralidad aisló por completo a España de los mercados.",
+      "Toda la riqueza de exportación se repartió por igual.",
+      "España adoptó el racionamiento militar francés en todos los sectores."
+    ],
+    "explanation": "Los impactos de exportaciones, escasez y precios fueron desiguales."
+  },
+  {
+    "id": "guerra-2-13",
+    "topic": "guerra",
+    "level": 2,
+    "prompt": "¿Qué tensión aparece entre los ideales de paz de Wilson y algunos resultados de París?",
+    "options": [
+      "La autodeterminación tropezó con fronteras disputadas e intereses imperiales.",
+      "Se reconoció inmediatamente a todas las colonias como Estados soberanos.",
+      "Ningún negociador habló de pueblos ni de nacionalidades.",
+      "Todas las nuevas fronteras siguieron un único criterio plebiscitario."
+    ],
+    "explanation": "Las decisiones combinaron principios, compromisos y jerarquías de poder."
+  },
+  {
+    "id": "guerra-2-14",
+    "topic": "guerra",
+    "level": 2,
+    "prompt": "¿Cómo se distingue un mandato de posguerra de la independencia plena?",
+    "options": [
+      "El territorio quedó administrado por una potencia bajo un marco internacional.",
+      "Los mandatos otorgaron plena autonomía desde el primer día.",
+      "Los mandatos devolvieron todos los territorios a Alemania.",
+      "La autoridad internacional desapareció en cuanto se creó el mandato."
+    ],
+    "explanation": "La supervisión internacional coexistió con control efectivo de potencias mandatarias."
+  },
+  {
+    "id": "guerra-2-15",
+    "topic": "guerra",
+    "level": 2,
+    "prompt": "¿Qué explica que el tratado de paz con Alemania y el de Austria fueran diferentes?",
+    "options": [
+      "La conferencia negoció tratados específicos para cada potencia derrotada.",
+      "Austria y Alemania formaban un único Estado en 1919.",
+      "Versalles fue solo un tratado comercial entre Francia e Italia.",
+      "Austria firmó el armisticio alemán como parte de su Gobierno."
+    ],
+    "explanation": "Versalles se vinculó a Alemania y Saint-Germain-en-Laye a Austria."
+  },
+  {
+    "id": "guerra-2-16",
+    "topic": "guerra",
+    "level": 2,
+    "prompt": "¿Qué límite institucional tuvo la Sociedad de Naciones desde su origen?",
+    "options": [
+      "Estados Unidos no ingresó pese al papel de Wilson en su propuesta.",
+      "Todos los países ingresaron y cedieron sus ejércitos en 1919.",
+      "La organización solo tenía socios en América.",
+      "Alemania dirigió la organización durante todo el primer año."
+    ],
+    "explanation": "El Senado estadounidense no ratificó el Tratado de Versalles que incluía el pacto de la Sociedad."
+  },
+  {
+    "id": "guerra-2-17",
+    "topic": "guerra",
+    "level": 2,
+    "prompt": "¿Qué diferencia hay entre los acuerdos de 1918 en Brest-Litovsk y el armisticio de noviembre?",
+    "options": [
+      "El primero sacó a Rusia del conflicto. El segundo paró la lucha entre Alemania y los aliados.",
+      "Ambos fueron el mismo documento con dos nombres.",
+      "Ghent sustituyó a ambos en 1919.",
+      "El armisticio de noviembre volvió a incorporar a la Rusia soviética a la guerra."
+    ],
+    "explanation": "Los dos acuerdos respondieron a frentes, partes y momentos distintos."
+  },
+  {
+    "id": "guerra-2-18",
+    "topic": "guerra",
+    "level": 2,
+    "prompt": "¿Por qué contar armas nuevas no basta para explicar un avance de 1918?",
+    "options": [
+      "También importaban coordinación, comunicaciones, logística y personal disponible.",
+      "El armamento nuevo no tuvo ninguna presencia en 1918.",
+      "Cualquier ejército con un tanque ganaba automáticamente.",
+      "El aprovisionamiento solo importó tras el final de la guerra."
+    ],
+    "explanation": "La eficacia depende de cómo se integran medios y capacidades en condiciones concretas."
+  },
+  {
+    "id": "guerra-2-19",
+    "topic": "guerra",
+    "level": 2,
+    "prompt": "¿Cómo se relaciona la propaganda con la historia social de la guerra?",
+    "options": [
+      "Muestra qué conductas se buscaba promover y qué presiones se ejercían sobre la población.",
+      "Cada cartel demuestra lo que toda la población pensaba.",
+      "Solo aporta fechas de batallas, sin información social.",
+      "Las imágenes oficiales permiten deducir automáticamente cifras de reclutamiento."
+    ],
+    "explanation": "Para medir recepción del mensaje hacen falta fuentes adicionales, como cartas o registros."
+  },
+  {
+    "id": "guerra-2-20",
+    "topic": "guerra",
+    "level": 2,
+    "prompt": "¿Qué explicación evita tratar la paz de 1919 como origen inevitable de la Segunda Guerra Mundial?",
+    "options": [
+      "Identificar sus tensiones y también decisiones y crisis posteriores.",
+      "Suponer que las decisiones de los años veinte y treinta fueron irrelevantes.",
+      "Afirmar que los tratados garantizaban una paz perpetua.",
+      "Reducir toda la política europea a una sola cláusula de 1919."
+    ],
+    "explanation": "Versalles y otros acuerdos condicionaron el contexto, pero no predeterminaron los acontecimientos siguientes."
+  },
+  {
+    "id": "guerra-3-01",
+    "topic": "guerra",
+    "level": 3,
+    "prompt": "¿Qué efecto analítico tiene separar estructuras, contingencias y decisiones en la crisis de julio?",
+    "options": [
+      "Permite explicar por qué la guerra era posible y por qué ocurrió entonces de esa forma.",
+      "Convierte todos los compromisos en reacciones automáticas.",
+      "Hace innecesario estudiar la correspondencia diplomática.",
+      "Demuestra que cualquier atentado en Europa provocaba la misma guerra."
+    ],
+    "explanation": "Las estructuras acotan opciones. Las decisiones en secuencia ayudan a explicar el resultado concreto."
+  },
+  {
+    "id": "guerra-3-02",
+    "topic": "guerra",
+    "level": 3,
+    "prompt": "¿Qué evidencia distinguiría una movilización defensiva de un paso que un rival interpreta como ofensivo?",
+    "options": [
+      "Planes, calendarios, comunicaciones y percepciones registradas en ambos lados.",
+      "Solo la descripción pública de quien se moviliza.",
+      "La nacionalidad del historiador que escribe después.",
+      "El número de soldados sin conocer su destino ni el momento."
+    ],
+    "explanation": "Es preciso separar intención, capacidad desplegada e interpretación del otro gobierno."
+  },
+  {
+    "id": "guerra-3-03",
+    "topic": "guerra",
+    "level": 3,
+    "prompt": "¿Qué problema presenta usar solo las memorias de un general para describir la estrategia de 1914?",
+    "options": [
+      "Puede justificar decisiones retrospectivamente y omitir planes alternativos.",
+      "Las memorias se redactan siempre antes de los hechos.",
+      "La memoria de un testigo no puede aportar información alguna.",
+      "La fecha de publicación elimina todo sesgo."
+    ],
+    "explanation": "Órdenes contemporáneas, diarios, mapas y testimonios pueden contrastar la versión posterior."
+  },
+  {
+    "id": "guerra-3-04",
+    "topic": "guerra",
+    "level": 3,
+    "prompt": "¿Cómo evaluarías el papel de la logística en la diferente movilidad de los frentes?",
+    "options": [
+      "Comparar densidad de tropas, redes ferroviarias, distancias y capacidad de suministros.",
+      "Comparar solo el nombre de las unidades.",
+      "Aplicar la experiencia de una trinchera a todos los frentes.",
+      "Usar solamente el número de Estados fronterizos."
+    ],
+    "explanation": "La interacción entre espacio, transporte y densidad militar delimita las opciones operativas."
+  },
+  {
+    "id": "guerra-3-05",
+    "topic": "guerra",
+    "level": 3,
+    "prompt": "¿Qué sesgo habría al medir el desgaste solo por las bajas de un bando?",
+    "options": [
+      "Ignoraría la capacidad relativa de reemplazo, abastecimiento y cohesión.",
+      "Medir bajas es suficiente porque ambos bandos tenían recursos idénticos.",
+      "Una comparación obligaría a descartar por completo datos de bajas.",
+      "La capacidad de reponer tropas no importa en una guerra prolongada."
+    ],
+    "explanation": "Cantidades parecidas pueden tener impactos distintos según los recursos disponibles."
+  },
+  {
+    "id": "guerra-3-06",
+    "topic": "guerra",
+    "level": 3,
+    "prompt": "¿Qué aporta seguir las rutas de tropas, trabajadores y suministros coloniales?",
+    "options": [
+      "Revela conexiones imperiales que una historia centrada en Estados europeos puede ocultar.",
+      "Demuestra que las colonias apenas influyeron porque estaban lejos.",
+      "Elimina la necesidad de considerar el reclutamiento coercitivo.",
+      "Prueba que todos los combatientes tenían los mismos derechos."
+    ],
+    "explanation": "El enfoque transimperial vincula frentes y retaguardias y permite comparar experiencias."
+  },
+  {
+    "id": "guerra-3-07",
+    "topic": "guerra",
+    "level": 3,
+    "prompt": "¿Qué inferencia es más sólida al encontrar precios al alza y menos importaciones en Alemania?",
+    "options": [
+      "La escasez es plausible, pero hay que contrastar cosechas, distribución y política de precios.",
+      "El bloqueo explica por sí solo cada cambio en los precios.",
+      "La escasez se descarta porque solo hay evidencia económica.",
+      "Todas las ciudades padecieron exactamente el mismo efecto."
+    ],
+    "explanation": "La coincidencia no basta para cuantificar el efecto del bloqueo respecto a otras causas."
+  },
+  {
+    "id": "guerra-3-08",
+    "topic": "guerra",
+    "level": 3,
+    "prompt": "¿Cómo estudiarías si el reclutamiento de mujeres produjo un cambio duradero?",
+    "options": [
+      "Comparando sectores, salarios y empleo antes, durante y después, con atención a cada país.",
+      "Usando solo carteles de fábricas de municiones durante la guerra.",
+      "Dando por equivalente entrar en una fábrica y ganar igualdad jurídica.",
+      "Contando únicamente altas laborales en un mes de 1917."
+    ],
+    "explanation": "La duración y calidad del cambio se miden siguiendo trayectorias posteriores y diferencias sectoriales."
+  },
+  {
+    "id": "guerra-3-09",
+    "topic": "guerra",
+    "level": 3,
+    "prompt": "¿Por qué el artículo 231 de Versalles debe leerse junto con las cláusulas que lo rodean?",
+    "options": [
+      "Sustentaba jurídicamente las reparaciones, aunque se percibiera como atribución de culpa.",
+      "Derogaba la Sociedad de Naciones de manera expresa.",
+      "Definía la ruta de todas las nuevas fronteras europeas.",
+      "Regulaba el desarme británico y francés."
+    ],
+    "explanation": "Distinguir función jurídica y recepción política evita convertir la cláusula en una explicación única de la guerra."
+  },
+  {
+    "id": "guerra-3-10",
+    "topic": "guerra",
+    "level": 3,
+    "prompt": "¿Qué precaución requiere afirmar que la neutralidad española causó inflación?",
+    "options": [
+      "Separar precios internacionales, exportaciones, oferta interior y otros factores.",
+      "Usar un índice de precios de Francia como única prueba.",
+      "Suponer una subida idéntica en todas las regiones y hogares.",
+      "Comparar solamente salarios nominales sin precios."
+    ],
+    "explanation": "La neutralidad describe la posición diplomática. Los mecanismos económicos concretos deben identificarse."
+  },
+  {
+    "id": "guerra-3-11",
+    "topic": "guerra",
+    "level": 3,
+    "prompt": "En un debate sobre la campaña de Gallípoli, ¿qué distingue mejor fines y resultados?",
+    "options": [
+      "Contrastar los objetivos iniciales con los efectos militares, diplomáticos y logísticos observados.",
+      "Tomar la retirada final como el objetivo original.",
+      "Inferir éxito estratégico únicamente de que se desembarcó.",
+      "Usar solo el número de países aliados participantes."
+    ],
+    "explanation": "Desembarcar era un medio. Abrir la ruta y modificar la posición otomana eran objetivos mayores."
+  },
+  {
+    "id": "guerra-3-12",
+    "topic": "guerra",
+    "level": 3,
+    "prompt": "¿Qué límites muestra la creación de Estados nuevos en la Europa de posguerra?",
+    "options": [
+      "La coincidencia entre Estado y nación era incompleta y quedaron minorías en nuevas fronteras.",
+      "Los planes de autodeterminación eliminaron todas las minorías en 1919.",
+      "El colapso imperial no produjo ningún cambio territorial.",
+      "Cada frontera respondía a identidades nacionales indiscutidas."
+    ],
+    "explanation": "Los criterios políticos, económicos y estratégicos no coincidían necesariamente con la distribución de poblaciones."
+  },
+  {
+    "id": "guerra-3-13",
+    "topic": "guerra",
+    "level": 3,
+    "prompt": "¿Qué fuentes usarías para medir el alcance real de la propaganda de movilización?",
+    "options": [
+      "Material distribuido, tiradas, encuestas o cartas y registros de conductas.",
+      "La impresión estética del cartel más conocido.",
+      "Solo el lema más repetido por el Gobierno.",
+      "Los colores más usados como sustituto de la recepción."
+    ],
+    "explanation": "Difusión, recepción y cambio de conducta son dimensiones distintas."
+  },
+  {
+    "id": "guerra-3-14",
+    "topic": "guerra",
+    "level": 3,
+    "prompt": "¿Qué problema metodológico tiene comparar bajas de Verdún y del Somme sin definir categorías?",
+    "options": [
+      "Las cifras pueden mezclar muertos, heridos, desaparecidos y periodos distintos.",
+      "Las bajas de batallas distintas siempre se cuentan con el mismo método.",
+      "La duración no afecta a ninguna comparación histórica.",
+      "Si las fuentes son oficiales, su cobertura debe ser idéntica."
+    ],
+    "explanation": "Se necesitan definiciones y unidades comparables antes de extraer conclusiones."
+  },
+  {
+    "id": "guerra-3-15",
+    "topic": "guerra",
+    "level": 3,
+    "prompt": "¿Qué comparación aclara la relación entre ocupaciones y colonias tras 1919?",
+    "options": [
+      "Comparar prácticas administrativas y obligaciones internacionales en mandatos y anexiones.",
+      "Clasificar todo mandato como independencia inmediata.",
+      "Asignar idéntica soberanía a territorios bajo gobernantes distintos.",
+      "Ignorar los cambios jurídicos porque todos afectaron a imperios."
+    ],
+    "explanation": "Las etiquetas legales pueden cambiar sin abolir la subordinación, pero conviene identificar diferencias efectivas."
+  },
+  {
+    "id": "guerra-3-16",
+    "topic": "guerra",
+    "level": 3,
+    "prompt": "¿Cómo evaluar la hipótesis de que las tropas estadounidenses inclinaron decisivamente la balanza?",
+    "options": [
+      "Cruzar calendarios de despliegue, reservas aliadas y alemanas, logística y resultados de ofensivas.",
+      "Identificar la fecha de la declaración y dar la hipótesis por probada.",
+      "Medir solo la población total de Estados Unidos.",
+      "Ignorar la intervención económica, naval e industrial."
+    ],
+    "explanation": "La hipótesis requiere ligar la llegada de capacidades a la situación concreta de ambos lados."
+  },
+  {
+    "id": "guerra-3-17",
+    "topic": "guerra",
+    "level": 3,
+    "prompt": "Una carta de un soldado no menciona el miedo. ¿Cuál es la mejor interpretación inicial?",
+    "options": [
+      "Examinar censura, destinatario y convenciones antes de inferir una experiencia personal.",
+      "El silencio demuestra que ningún soldado sentía miedo.",
+      "La carta prueba que no había censura.",
+      "Toda carta de guerra es ficción y debe descartarse."
+    ],
+    "explanation": "La ausencia de un tema puede reflejar autocensura o expectativas del destinatario, además de experiencia."
+  },
+  {
+    "id": "guerra-3-18",
+    "topic": "guerra",
+    "level": 3,
+    "prompt": "¿Qué nexo entre planes previos y batalla del Marne debería evitar un historiador?",
+    "options": [
+      "Identificar sin matices el plan inicial con todas las operaciones reales de agosto y septiembre.",
+      "Comparar expectativas previas con despliegues reales.",
+      "Estudiar adaptaciones a logística y resistencia aliada.",
+      "Distinguir órdenes operativas de reconstrucciones posteriores."
+    ],
+    "explanation": "Las campañas se modifican por decisiones, fricciones y respuestas adversarias."
+  },
+  {
+    "id": "guerra-3-19",
+    "topic": "guerra",
+    "level": 3,
+    "prompt": "¿Qué distinguiría una explicación de la paz de 1919 centrada en Estados de otra centrada en poblaciones?",
+    "options": [
+      "La segunda examina también minorías, migraciones y demandas que no llegan a la mesa negociadora.",
+      "La segunda estudia tratados sin considerar sus efectos.",
+      "La primera debe excluir a los gobiernos negociadores.",
+      "Ambas deben suponer que las poblaciones compartían un único interés."
+    ],
+    "explanation": "El cambio de escala permite ver quién pudo negociar y quién experimentó las consecuencias."
+  },
+  {
+    "id": "guerra-3-20",
+    "topic": "guerra",
+    "level": 3,
+    "prompt": "¿Qué enfoque distingue pérdidas militares de mortalidad civil relacionada con la guerra?",
+    "options": [
+      "Separar registros de combate, mortalidad de población y causas concurrentes, incluida enfermedad.",
+      "Sumar series sin comprobar duplicados ni cobertura.",
+      "Contar todos los fallecimientos del periodo como muertos de combate.",
+      "Excluir por definición el hambre y los desplazamientos del análisis."
+    ],
+    "explanation": "Diferentes mecanismos y fuentes requieren categorías claras y estimaciones prudentes."
+  }
+]
