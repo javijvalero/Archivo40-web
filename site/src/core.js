@@ -2,6 +2,7 @@ export const checkpoints = new Map([[15, 10], [30, 30], [40, 60]]);
 export const topics = { imperialismo: 'Imperialismo', guerra: 'Primera Guerra Mundial' };
 export const ranks = ['4.º ESO · Medio-alto', '4.º ESO · Sobresaliente', 'Desafío universitario'];
 const counts = [15, 15, 10];
+const notesCounts = [15, 5, 0];
 export const emptyState = () => ({ balance: 0, attempt: null, recent: [], ledger: [], best: 0 });
 
 export function shuffle(items, random = Math.random) {
@@ -15,15 +16,23 @@ export function shuffle(items, random = Math.random) {
 
 export function makeDeck(bank, topic, recent = [], random = Math.random) {
   const activeTopics = topic === 'mixto' ? Object.keys(topics) : [topic];
+  const recentIds = new Set(recent);
+  const orderPool = pool => [
+    ...shuffle(pool.filter(q => !recentIds.has(q.id)), random),
+    ...shuffle(pool.filter(q => recentIds.has(q.id)), random)
+  ];
   return counts.flatMap((count, level) => {
     const queues = activeTopics.map(key => {
       const pool = bank.filter(q => q.topic === key && q.level === level + 1);
-      return [...shuffle(pool.filter(q => !recent.includes(q.id)), random),
-        ...shuffle(pool.filter(q => recent.includes(q.id)), random)];
+      return {
+        notes: orderPool(pool.filter(q => q.notesPages)),
+        general: orderPool(pool.filter(q => !q.notesPages))
+      };
     });
     const offset = Math.floor(random() * queues.length);
     return Array.from({ length: count }, (_, i) => {
-      const question = queues[(i + offset) % queues.length].shift();
+      const { notes, general } = queues[(i + offset) % queues.length];
+      const question = i < notesCounts[level] ? notes.shift() : general.shift() ?? notes.shift();
       if (!question) throw Error('El banco de preguntas no cubre este tramo.');
       return { id: question.id, order: shuffle([0, 1, 2, 3], random) };
     });

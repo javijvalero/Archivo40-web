@@ -59,7 +59,8 @@ function home() {
         <option value="mixto">Imperialismo + Primera Guerra Mundial</option>
         ${Object.entries(topics).map(([id, name]) => `<option value="${id}">${name}</option>`).join('')}
       </select>
-      <div class="rules"><p>Un fallo cierra la partida. Los minutos asegurados se quedan en tu saldo.</p>
+      <div class="rules"><p>Las primeras 20 preguntas de cada nueva partida se basan en los apuntes.</p>
+        <p>Un fallo cierra la partida. Los minutos asegurados se quedan en tu saldo.</p>
         <p>${active ? 'Tu partida en curso se puede continuar gratis.' : state.balance === 0 ? 'Con el saldo a cero, el intento es gratis.' : state.balance < 10 ? 'Con 1–9 min, puedes canjear el saldo que queda para volver a jugar gratis.' : 'Un nuevo intento descuenta 10 min del saldo.'}</p></div>
       <button id="start" class="primary" ${!active && state.balance > 0 && state.balance < 10 ? 'disabled' : ''}>${active ? 'Continuar partida' : state.balance === 0 ? 'Empezar gratis' : 'Empezar · −10 min'}</button>
       <p class="error" id="screen-error" role="alert"></p>
@@ -76,14 +77,14 @@ function question(attempt) {
   const prize = correct && checkpoints.get(attempt.correct);
   const body = `<section class="paper question">
     <div class="panel-heading"><span>PREGUNTA ${String(attempt.index + 1).padStart(2, '0')} / 40</span><span class="rank rank-${q.level}">${ranks[q.level - 1]}</span></div>
-    <div class="topic">${topics[q.topic]}</div><h1 id="question-title" tabindex="-1">${q.prompt}</h1>
+    <div class="topic">${topics[q.topic]}${q.notesPages ? ' · Apuntes' : ''}</div><h1 id="question-title" tabindex="-1">${q.prompt}</h1>
     <div class="options" role="group" aria-labelledby="question-title">
     ${entry.order.map((option, i) => {
       const pressed = (feedback ? attempt.selected : choice) === option;
       const decoration = feedback && option === 0 ? 'right' : feedback && pressed ? 'wrong' : '';
       return `<button class="option ${decoration}" data-option="${option}" aria-pressed="${pressed}" ${feedback ? 'disabled' : ''}><b>${'ABCD'[i]}</b><span>${q.options[option]}</span>${decoration ? `<strong aria-label="${decoration === 'right' ? 'Correcta' : 'Incorrecta'}">${decoration === 'right' ? '✓' : '×'}</strong>` : ''}</button>`;
     }).join('')}</div>
-    ${feedback ? `<div id="answer-feedback" tabindex="-1" class="feedback ${correct ? 'positive' : 'negative'}"><strong>${prize ? '◆ Control asegurado · ' + prize + ' min en esta partida' : correct ? 'Correcto' : 'Fin de la escalada'}</strong><p>${q.explanation}</p></div>
+    ${feedback ? `<div id="answer-feedback" tabindex="-1" class="feedback ${correct ? 'positive' : 'negative'}"><strong>${prize ? '◆ Control asegurado · ' + prize + ' min en esta partida' : correct ? 'Correcto' : 'Fin de la escalada'}</strong><p>${q.explanation}</p>${q.notesPages ? `<p><small>Apuntes · pág. ${q.notesPages}</small></p>` : ''}</div>
       <button id="next" class="primary">${attempt.end ? 'Ver resultado' : 'Siguiente pregunta'}</button>` :
       '<button id="confirm-answer" class="primary" disabled>Confirmar respuesta</button>'}
     <button id="pause" class="flat">Guardar y salir</button><p class="error" id="screen-error" role="alert"></p>

@@ -780,6 +780,426 @@
     "explanation": "La conexión entre coerción, reducción de costes y extracción de excedente debe probarse con fuentes distintas."
   },
   {
+    "id": "imperialismo-apuntes-1-01",
+    "topic": "imperialismo",
+    "level": 1,
+    "prompt": "¿Qué relación establecen los apuntes entre industrialización e imperialismo del siglo XIX?",
+    "options": [
+      "Las potencias buscaban recursos y compradores para una economía industrial en expansión.",
+      "La industria hizo innecesario el comercio exterior.",
+      "Las fábricas europeas se trasladaron por completo a África.",
+      "Las colonias fijaban la política industrial de Europa."
+    ],
+    "explanation": "La expansión permitía obtener materias primas y energía a bajo coste y acceder a mercados.",
+    "notesPages": "1"
+  },
+  {
+    "id": "imperialismo-apuntes-1-02",
+    "topic": "imperialismo",
+    "level": 1,
+    "prompt": "¿Qué factor demográfico se usó para explicar la expansión colonial europea?",
+    "options": [
+      "La posibilidad de que parte de la población europea emigrara a las colonias.",
+      "La caída general de la población europea por debajo de la africana.",
+      "La reubicación de todas las industrias fuera de Europa.",
+      "La abolición de los movimientos migratorios transoceánicos."
+    ],
+    "explanation": "Los apuntes relacionan la emigración con el crecimiento de población y la falta de empleo para parte de ella.",
+    "notesPages": "1"
+  },
+  {
+    "id": "imperialismo-apuntes-1-03",
+    "topic": "imperialismo",
+    "level": 1,
+    "prompt": "¿Qué combinación describe dos justificaciones ideológicas de la expansión europea?",
+    "options": [
+      "El nacionalismo y la creencia en la superioridad europea.",
+      "La igualdad entre la metrópoli y las colonias y la defensa de su autonomía.",
+      "El rechazo a competir y la renuncia a extender el poder.",
+      "La prohibición de imponer costumbres y el derecho a separarse."
+    ],
+    "explanation": "El prestigio nacional y las ideas de superioridad racial y cultural ayudaron a justificar el dominio.",
+    "notesPages": "1"
+  },
+  {
+    "id": "imperialismo-apuntes-1-04",
+    "topic": "imperialismo",
+    "level": 1,
+    "prompt": "¿Qué efecto social se destaca para las poblaciones colonizadas?",
+    "options": [
+      "La explotación laboral convivió con privilegios para una minoría europea.",
+      "La industrialización colonial aseguró las mismas condiciones para todos.",
+      "La tierra y el capital se repartieron entre las poblaciones locales.",
+      "La metrópoli prohibió utilizar mano de obra de la colonia."
+    ],
+    "explanation": "La reorganización colonial produjo relaciones laborales y sociales desiguales.",
+    "notesPages": "2"
+  },
+  {
+    "id": "imperialismo-apuntes-1-05",
+    "topic": "imperialismo",
+    "level": 1,
+    "prompt": "¿Qué consecuencia cultural identifica el tema de imperialismo?",
+    "options": [
+      "La imposición de instituciones o costumbres europeas a parte de las poblaciones colonizadas.",
+      "El abandono obligatorio de la cultura europea en las metrópolis.",
+      "La desaparición de las escuelas controladas por europeos.",
+      "El intercambio cultural siempre libre y en igualdad."
+    ],
+    "explanation": "La llamada occidentalización podía servir como instrumento de subordinación cultural.",
+    "notesPages": "2"
+  },
+  {
+    "id": "imperialismo-apuntes-1-06",
+    "topic": "imperialismo",
+    "level": 1,
+    "prompt": "¿Qué ríos aparecen en los acuerdos de navegación de la Conferencia de Berlín?",
+    "options": [
+      "El Níger y el Congo.",
+      "El Nilo y el Zambeze.",
+      "El Senegal y el Orange.",
+      "El Limpopo y el Volta."
+    ],
+    "explanation": "La navegación en los ríos Níger y Congo fue objeto de disposiciones del Acta de Berlín.",
+    "notesPages": "2"
+  },
+  {
+    "id": "imperialismo-apuntes-1-07",
+    "topic": "imperialismo",
+    "level": 1,
+    "prompt": "¿Por qué podía ser conflictivo el trazado de fronteras coloniales en África?",
+    "options": [
+      "Podía dividir comunidades o reunir a poblaciones bajo una autoridad impuesta.",
+      "Convirtió cada comunidad en un Estado independiente.",
+      "Se basó exclusivamente en la elección de las poblaciones locales.",
+      "Coincidió en todos los casos con los límites políticos existentes."
+    ],
+    "explanation": "Las prioridades de las potencias no coincidían necesariamente con los vínculos anteriores.",
+    "notesPages": "2"
+  },
+  {
+    "id": "imperialismo-apuntes-1-08",
+    "topic": "imperialismo",
+    "level": 1,
+    "prompt": "¿Qué dos corrientes se alternaron en el gobierno británico durante la época victoriana?",
+    "options": [
+      "Conservadores y liberales.",
+      "Confederados y unionistas estadounidenses.",
+      "Republicanos y bonapartistas.",
+      "Socialistas y nacionalistas irlandeses."
+    ],
+    "explanation": "Los apuntes destacan la alternancia entre el Partido Conservador y el Liberal durante el reinado de Victoria.",
+    "notesPages": "2"
+  },
+  {
+    "id": "imperialismo-apuntes-1-09",
+    "topic": "imperialismo",
+    "level": 1,
+    "prompt": "¿Con qué movimiento se relaciona a los fenianos en los apuntes?",
+    "options": [
+      "Con el republicanismo nacionalista irlandés.",
+      "Con la Comuna de París.",
+      "Con la unificación de Alemania.",
+      "Con la reforma Meiji."
+    ],
+    "explanation": "El fenianismo defendía la independencia de Irlanda y se vinculaba a su tradición republicana.",
+    "notesPages": "2"
+  },
+  {
+    "id": "imperialismo-apuntes-1-10",
+    "topic": "imperialismo",
+    "level": 1,
+    "prompt": "¿Qué territorios perdió Francia tras la guerra franco-prusiana?",
+    "options": [
+      "Alsacia y parte de Lorena.",
+      "Istria y Dalmacia.",
+      "Flandes y Valonia.",
+      "Venecia y Lombardía."
+    ],
+    "explanation": "La cesión a la nueva Alemania alimentó la rivalidad franco-alemana. Convencionalmente se habla de Alsacia-Lorena.",
+    "notesPages": "3"
+  },
+  {
+    "id": "imperialismo-apuntes-1-11",
+    "topic": "imperialismo",
+    "level": 1,
+    "prompt": "¿Qué régimen francés se proclamó tras la caída de Napoleón III en 1870?",
+    "options": [
+      "La Tercera República.",
+      "El Segundo Imperio.",
+      "La monarquía de Luis Felipe.",
+      "El Primer Imperio."
+    ],
+    "explanation": "La derrota militar y la captura de Napoleón III precipitaron la caída del Segundo Imperio.",
+    "notesPages": "3"
+  },
+  {
+    "id": "imperialismo-apuntes-1-12",
+    "topic": "imperialismo",
+    "level": 1,
+    "prompt": "¿Qué fue la Comuna de París de 1871?",
+    "options": [
+      "Una experiencia breve de gobierno revolucionario en París.",
+      "El tratado que transfirió Alsacia a Alemania.",
+      "El pacto entre el Estado francés y Prusia para fundar un imperio común.",
+      "Una colonia francesa gobernada desde la capital."
+    ],
+    "explanation": "Grupos populares, obreros y republicanos radicales participaron en la Comuna, finalmente reprimida.",
+    "notesPages": "3"
+  },
+  {
+    "id": "imperialismo-apuntes-1-13",
+    "topic": "imperialismo",
+    "level": 1,
+    "prompt": "¿Qué compartían Austria y Hungría tras el acuerdo que dio origen a la monarquía dual?",
+    "options": [
+      "La política exterior y las fuerzas armadas comunes.",
+      "Un solo parlamento para toda la legislación interna.",
+      "Un gobierno local idéntico en todas las regiones.",
+      "Una política exterior independiente para cada reino."
+    ],
+    "explanation": "La estructura dual preservó instituciones internas diferenciadas y compartió competencias clave.",
+    "notesPages": "3"
+  },
+  {
+    "id": "imperialismo-apuntes-1-14",
+    "topic": "imperialismo",
+    "level": 1,
+    "prompt": "¿Qué problema siguió teniendo el Imperio austrohúngaro después del acuerdo de 1867?",
+    "options": [
+      "Las tensiones entre nacionalidades dentro de un imperio diverso.",
+      "La falta absoluta de una administración militar.",
+      "El conflicto colonial por el gobierno de Alaska.",
+      "La disputa por la anexión de Irlanda."
+    ],
+    "explanation": "El arreglo austrohúngaro no resolvió las reivindicaciones de los demás pueblos del imperio.",
+    "notesPages": "3"
+  },
+  {
+    "id": "imperialismo-apuntes-1-15",
+    "topic": "imperialismo",
+    "level": 1,
+    "prompt": "¿Qué territorio vendió el Imperio ruso a Estados Unidos?",
+    "options": [
+      "Alaska.",
+      "Siberia oriental.",
+      "Corea.",
+      "La península de Crimea."
+    ],
+    "explanation": "La venta de Alaska, mencionada en el apartado sobre Rusia, se realizó en 1867.",
+    "notesPages": "3"
+  },
+  {
+    "id": "imperialismo-apuntes-1-16",
+    "topic": "imperialismo",
+    "level": 1,
+    "prompt": "¿Qué estrechos ayudan a explicar el interés estratégico por el Imperio otomano?",
+    "options": [
+      "El Bósforo y los Dardanelos.",
+      "Gibraltar y el canal de Suez.",
+      "El estrecho de Ormuz y el de Malaca.",
+      "El estrecho de Bering y el de Magallanes."
+    ],
+    "explanation": "El paso por los estrechos otomanos conectaba el mar Negro con la ruta hacia el Mediterráneo.",
+    "notesPages": "3"
+  },
+  {
+    "id": "imperialismo-apuntes-1-17",
+    "topic": "imperialismo",
+    "level": 1,
+    "prompt": "¿En qué se diferenciaban económicamente el Norte y el Sur de Estados Unidos antes de la Guerra de Secesión?",
+    "options": [
+      "El Norte estaba más industrializado y el Sur dependía más de la agricultura esclavista.",
+      "El Sur concentraba casi toda la industria y el Norte las plantaciones esclavistas.",
+      "Ambos tenían un modelo agrario e industrial idéntico.",
+      "El Norte dependía de las plantaciones de algodón y el Sur de la minería antártica."
+    ],
+    "explanation": "La esclavitud de plantación fue central en la economía sureña y en el conflicto político entre ambos bloques.",
+    "notesPages": "3"
+  },
+  {
+    "id": "imperialismo-apuntes-1-18",
+    "topic": "imperialismo",
+    "level": 1,
+    "prompt": "¿Qué resultado político tuvo la victoria de la Unión en la Guerra de Secesión?",
+    "options": [
+      "Se mantuvo la unidad de Estados Unidos y se abolió la esclavitud.",
+      "Se reconoció la Confederación como Estado independiente.",
+      "Se dividió el país en dos Estados y ambos conservaron la esclavitud.",
+      "Se dio a México soberanía sobre la Confederación."
+    ],
+    "explanation": "La derrota de la Confederación frustró la secesión. La Decimotercera Enmienda abolió la esclavitud con su excepción penal.",
+    "notesPages": "4"
+  },
+  {
+    "id": "imperialismo-apuntes-1-19",
+    "topic": "imperialismo",
+    "level": 1,
+    "prompt": "¿Qué proceso facilitó que Japón compitiera por la influencia en Asia oriental?",
+    "options": [
+      "Las reformas de la era Meiji.",
+      "La restauración del poder colonial británico en Japón.",
+      "La derrota de Japón en ambas guerras por Corea.",
+      "La fundación de la Tercera República francesa."
+    ],
+    "explanation": "La modernización del Estado, la economía y las fuerzas armadas japonesas amplió sus posibilidades de expansión.",
+    "notesPages": "4"
+  },
+  {
+    "id": "imperialismo-apuntes-1-20",
+    "topic": "imperialismo",
+    "level": 1,
+    "prompt": "¿Qué territorio ocupaba un lugar central en las rivalidades de Japón con China y Rusia?",
+    "options": [
+      "Corea.",
+      "Filipinas.",
+      "Ceilán.",
+      "Singapur."
+    ],
+    "explanation": "Japón combatió contra China y Rusia en distintos momentos y acabó anexionando Corea en 1910.",
+    "notesPages": "4"
+  },
+  {
+    "id": "imperialismo-apuntes-2-01",
+    "topic": "imperialismo",
+    "level": 2,
+    "prompt": "¿Por qué un intento de regular las ocupaciones coloniales como el de Berlín pudo intensificar la rivalidad?",
+    "options": [
+      "Las reglas entre potencias podían acelerar la carrera por afirmar el control de territorios.",
+      "Las reglas eliminaron los intereses comerciales de los participantes.",
+      "La conferencia concedió la independencia inmediata a toda África.",
+      "Las potencias acordaron congelar todas sus reclamaciones para siempre."
+    ],
+    "explanation": "Una regla común reducía ciertas disputas inmediatas, pero no suprimía la competencia por ocupar territorios.",
+    "notesPages": "2"
+  },
+  {
+    "id": "imperialismo-apuntes-2-02",
+    "topic": "imperialismo",
+    "level": 2,
+    "prompt": "Un puerto colonial exporta materias primas y vende manufacturas importadas. ¿A quién favorece sobre todo ese modelo según los apuntes?",
+    "options": [
+      "A la metrópoli, que asegura suministros y un mercado para sus productos.",
+      "A la colonia, que controla los aranceles y decide libremente todos sus precios.",
+      "A las economías de subsistencia, que ganan autonomía industrial.",
+      "A todos los grupos por igual, con independencia de quién controla el comercio."
+    ],
+    "explanation": "Los apuntes subrayan la subordinación económica de la colonia al interés de la metrópoli.",
+    "notesPages": "1"
+  },
+  {
+    "id": "imperialismo-apuntes-2-03",
+    "topic": "imperialismo",
+    "level": 2,
+    "prompt": "¿Qué conecta la expansión industrial británica con el interés por el canal de Suez?",
+    "options": [
+      "Una vía marítima más corta facilitaba el comercio y la comunicación con sus posesiones orientales.",
+      "El canal trasladaba la industria británica a los Balcanes.",
+      "El canal separaba a Reino Unido de sus rutas comerciales asiáticas.",
+      "La vía tenía utilidad exclusivamente electoral en el Reino Unido."
+    ],
+    "explanation": "El canal acortaba la ruta hacia India y el Índico y tenía valor estratégico para el imperio británico.",
+    "notesPages": "2"
+  },
+  {
+    "id": "imperialismo-apuntes-2-04",
+    "topic": "imperialismo",
+    "level": 2,
+    "prompt": "¿Qué cambio francés se entiende mejor al relacionar la guerra franco-prusiana y la Comuna?",
+    "options": [
+      "La derrota exterior precipitó un cambio de régimen y agudizó el conflicto político interno.",
+      "La victoria de Napoleón III consolidó la Comuna como gobierno imperial.",
+      "La Comuna surgió para impedir que Francia perdiera Alaska.",
+      "La derrota instauró una monarquía dual con Prusia."
+    ],
+    "explanation": "La crisis de 1870–1871 conectó el derrumbe imperial y el conflicto revolucionario en París.",
+    "notesPages": "3"
+  },
+  {
+    "id": "imperialismo-apuntes-2-05",
+    "topic": "imperialismo",
+    "level": 2,
+    "prompt": "¿Qué demuestra que la monarquía dual compartiera la política exterior, pero mantuviera gobiernos internos diferenciados?",
+    "options": [
+      "Fue un compromiso para mantener unido el imperio que dejó sin resolver otras demandas nacionales.",
+      "Fue una separación completa sin instituciones comunes.",
+      "Otorgó la misma autonomía a todas las nacionalidades del imperio.",
+      "El conflicto nacional desapareció al unificarse todos los parlamentos."
+    ],
+    "explanation": "El compromiso resolvía principalmente la relación entre Austria y Hungría y no la de todos los grupos.",
+    "notesPages": "3"
+  },
+  {
+    "id": "imperialismo-apuntes-2-06",
+    "topic": "imperialismo",
+    "level": 2,
+    "prompt": "¿A qué se refiere la «cuestión de Oriente» en el contexto de los apuntes?",
+    "options": [
+      "A la competencia por territorios e influencia a medida que se debilitaba el Imperio otomano.",
+      "A la rivalidad exclusiva entre Japón y China por Corea.",
+      "A la compra de Alaska por Estados Unidos.",
+      "A la disputa entre Francia y Prusia por Alsacia-Lorena."
+    ],
+    "explanation": "La pérdida de poder otomano abrió disputas, especialmente por territorios balcánicos y posiciones estratégicas.",
+    "notesPages": "3"
+  },
+  {
+    "id": "imperialismo-apuntes-2-07",
+    "topic": "imperialismo",
+    "level": 2,
+    "prompt": "¿Por qué el fin de la esclavitud estadounidense no se explica bien solo por los intereses arancelarios del Norte?",
+    "options": [
+      "Porque la esclavitud y su expansión ocupaban el centro del conflicto por la secesión.",
+      "Porque ambos lados habían abolido la esclavitud antes de la guerra.",
+      "Porque la Confederación se formó para acabar con las plantaciones.",
+      "Porque la guerra no produjo cambios legales sobre la esclavitud."
+    ],
+    "explanation": "Los contrastes económicos ayudan a entender el contexto, pero no sustituyen el papel central de la esclavitud en el conflicto.",
+    "notesPages": "3–4"
+  },
+  {
+    "id": "imperialismo-apuntes-2-08",
+    "topic": "imperialismo",
+    "level": 2,
+    "prompt": "¿Qué relación establece el tema entre la reforma Meiji y la expansión sobre Corea?",
+    "options": [
+      "La modernización reforzó la capacidad japonesa para competir militar y políticamente en la región.",
+      "Japón renunció a intervenir en Corea al adoptar las reformas.",
+      "Las reformas restituyeron a China el control del gobierno japonés.",
+      "Las reformas empezaron después de la anexión japonesa de Corea."
+    ],
+    "explanation": "El cambio interno permitió hacer valer objetivos imperiales, sin que estos dependieran solo del comercio.",
+    "notesPages": "4"
+  },
+  {
+    "id": "imperialismo-apuntes-2-09",
+    "topic": "imperialismo",
+    "level": 2,
+    "prompt": "¿Cómo se relacionan los objetivos británicos de continuidad territorial en África y la competencia colonial?",
+    "options": [
+      "La presencia de otras potencias podía interrumpir rutas y conexiones entre posesiones británicas.",
+      "Las colonias vecinas nunca afectaban a las comunicaciones imperiales.",
+      "La continuidad británica dependía únicamente de las fronteras de Europa.",
+      "La competencia desaparecía cuando una ruta atravesaba varias colonias."
+    ],
+    "explanation": "La rivalidad trataba también de comunicaciones, rutas y posición estratégica.",
+    "notesPages": "2"
+  },
+  {
+    "id": "imperialismo-apuntes-2-10",
+    "topic": "imperialismo",
+    "level": 2,
+    "prompt": "¿Por qué es compatible que Berlín combatiera la trata y que continuara la explotación colonial?",
+    "options": [
+      "Una disposición contra la trata no eliminaba otras formas de trabajo coercitivo bajo el dominio colonial.",
+      "La Conferencia prohibió todo trabajo en las colonias.",
+      "Toda relación laboral colonial pasó a ser voluntaria inmediatamente.",
+      "El fin del comercio de personas garantizó por sí solo soberanía y salarios iguales."
+    ],
+    "explanation": "Conviene separar las disposiciones contra la trata de la persistencia de prácticas coercitivas.",
+    "notesPages": "2"
+  },
+  {
     "id": "guerra-1-01",
     "topic": "guerra",
     "level": 1,
@@ -1558,5 +1978,467 @@
       "Excluir por definición el hambre y los desplazamientos del análisis."
     ],
     "explanation": "Diferentes mecanismos y fuentes requieren categorías claras y estimaciones prudentes."
+  },
+  {
+    "id": "guerra-apuntes-1-01",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿Qué significa «Paz Armada» en el contexto previo a 1914?",
+    "options": [
+      "Una etapa de fuertes tensiones y preparación militar sin una guerra general europea.",
+      "Un acuerdo que desarmó por igual a todas las grandes potencias.",
+      "La paz firmada por Rusia en 1918.",
+      "El nombre de los tratados que cerraron la guerra."
+    ],
+    "explanation": "La preparación para una posible guerra convivía con la ausencia de un conflicto general entre las grandes potencias.",
+    "notesPages": "4–5"
+  },
+  {
+    "id": "guerra-apuntes-1-02",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿Qué pareja de países pertenecía a la Triple Entente de antes de 1914?",
+    "options": [
+      "Francia y Rusia.",
+      "Alemania y Austria-Hungría.",
+      "Italia y Alemania.",
+      "Austria-Hungría y Reino Unido."
+    ],
+    "explanation": "La Triple Entente relacionaba a Francia, Reino Unido y Rusia mediante distintos acuerdos.",
+    "notesPages": "4"
+  },
+  {
+    "id": "guerra-apuntes-1-03",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿Qué relación tenían Alemania, Austria-Hungría e Italia antes de 1914?",
+    "options": [
+      "Formaban la Triple Alianza.",
+      "Eran fundadoras de la Triple Entente.",
+      "Habían firmado la Paz de París.",
+      "Formaron juntas la Sociedad de Naciones en 1914."
+    ],
+    "explanation": "Italia se mantuvo neutral al comienzo de la guerra y entró del lado aliado en 1915.",
+    "notesPages": "4–5"
+  },
+  {
+    "id": "guerra-apuntes-1-04",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿Qué conflicto previo explica la disputa franco-alemana por Alsacia-Lorena?",
+    "options": [
+      "La guerra franco-prusiana.",
+      "La Guerra de Secesión.",
+      "La guerra ruso-japonesa.",
+      "La revolución Meiji."
+    ],
+    "explanation": "La pérdida de los territorios en 1871 se convirtió en una fuente de tensión posterior.",
+    "notesPages": "5"
+  },
+  {
+    "id": "guerra-apuntes-1-05",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿Qué objetivo nacionalista de Serbia ayuda a entender la tensión con Austria-Hungría en los Balcanes?",
+    "options": [
+      "Reunir bajo su impulso a poblaciones eslavas del sur, incluidas las de territorios como Bosnia.",
+      "Recuperar para Serbia las colonias alemanas de África central.",
+      "Formar una unión con el Imperio británico en Asia.",
+      "Anexionarse Alsacia y Lorena para controlar el Rin."
+    ],
+    "explanation": "El proyecto de la Gran Serbia chocaba con el control austrohúngaro de Bosnia y otras zonas.",
+    "notesPages": "5"
+  },
+  {
+    "id": "guerra-apuntes-1-06",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿Qué hecho de Sarajevo desencadenó la crisis de 1914?",
+    "options": [
+      "El asesinato del heredero austrohúngaro Francisco Fernando.",
+      "La proclamación de la Tercera República francesa.",
+      "La invasión de Bélgica por Francia.",
+      "La firma de la paz con la Rusia soviética."
+    ],
+    "explanation": "El atentado abrió la crisis inmediata sobre un contexto previo de tensiones.",
+    "notesPages": "5"
+  },
+  {
+    "id": "guerra-apuntes-1-07",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿Qué potencia apoyó a Serbia frente a Austria-Hungría y estaba vinculada a Francia?",
+    "options": [
+      "Rusia.",
+      "Italia.",
+      "El Imperio otomano.",
+      "Bulgaria."
+    ],
+    "explanation": "Rusia respaldó a Serbia en la crisis balcánica y mantenía una alianza con Francia.",
+    "notesPages": "5"
+  },
+  {
+    "id": "guerra-apuntes-1-08",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿En qué orden presentan los apuntes las tres grandes etapas de la guerra?",
+    "options": [
+      "Movimientos, posiciones y cambios a partir de 1917.",
+      "Posiciones, movilización de 1917 y movimientos de 1914.",
+      "Paz de París, guerra de posiciones y movimientos.",
+      "Cambios de 1917, Paz Armada y movimientos."
+    ],
+    "explanation": "La secuencia distingue la ofensiva inicial, el estancamiento en el frente occidental y los cambios de 1917–1918.",
+    "notesPages": "5–6"
+  },
+  {
+    "id": "guerra-apuntes-1-09",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿Qué país neutral atravesó Alemania para atacar Francia en 1914?",
+    "options": [
+      "Bélgica.",
+      "Suiza.",
+      "España.",
+      "Países Bajos."
+    ],
+    "explanation": "El avance alemán por Bélgica abrió otra vía hacia Francia y contribuyó a la entrada británica en la guerra.",
+    "notesPages": "6"
+  },
+  {
+    "id": "guerra-apuntes-1-10",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿Qué función cumplían las trincheras en el frente occidental?",
+    "options": [
+      "Proteger a los soldados del fuego enemigo y sostener posiciones defensivas.",
+      "Acelerar el avance de las columnas de caballería.",
+      "Servir solo como almacenes alejados del combate.",
+      "Evitar que hubiera artillería en el frente."
+    ],
+    "explanation": "Las excavaciones ofrecían cobertura. Abandonarlas exponía a las tropas al fuego, dificultando el avance.",
+    "notesPages": "6"
+  },
+  {
+    "id": "guerra-apuntes-1-11",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿Qué proceso interno explica la retirada de Rusia del conflicto?",
+    "options": [
+      "La Revolución rusa y la crisis del Estado y del ejército.",
+      "La Guerra de Secesión estadounidense.",
+      "La Comuna de París.",
+      "La Conferencia de Berlín."
+    ],
+    "explanation": "El nuevo Gobierno bolchevique buscó poner fin a la participación rusa y firmó la paz en 1918.",
+    "notesPages": "6"
+  },
+  {
+    "id": "guerra-apuntes-1-12",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿Qué intentaba conseguir Alemania con el mensaje a México conocido como telegrama Zimmermann?",
+    "options": [
+      "Una alianza contra Estados Unidos si este entraba en la guerra.",
+      "Que México se incorporase a la Triple Entente junto a Estados Unidos.",
+      "Que México anexionase territorios en el Báltico.",
+      "Que Estados Unidos se aliara con Austria-Hungría."
+    ],
+    "explanation": "La propuesta alemana ofrecía apoyo para recuperar territorios perdidos ante Estados Unidos.",
+    "notesPages": "6"
+  },
+  {
+    "id": "guerra-apuntes-1-13",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿Qué combinación reúne factores que acercaron a Estados Unidos a la entrada en 1917?",
+    "options": [
+      "La reanudación de la guerra submarina alemana sin restricciones y el telegrama Zimmermann.",
+      "La victoria de Japón en Corea y el Tratado de Trianon.",
+      "La revolución Meiji y la caída de Napoleón III.",
+      "La invasión de Rusia por Estados Unidos y la crisis de Fachoda."
+    ],
+    "explanation": "Ambos factores agravaron la crisis con Alemania en 1917. El Lusitania, hundido en 1915, era un transatlántico británico.",
+    "notesPages": "6"
+  },
+  {
+    "id": "guerra-apuntes-1-14",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿Qué dos Estados se unieron a Alemania y Austria-Hungría en el bando de las Potencias Centrales?",
+    "options": [
+      "El Imperio otomano y Bulgaria.",
+      "Rumanía e Italia.",
+      "Reino Unido y Francia.",
+      "Estados Unidos y Rusia."
+    ],
+    "explanation": "Los apuntes reúnen esas cuatro potencias en el bando central durante la contienda.",
+    "notesPages": "6"
+  },
+  {
+    "id": "guerra-apuntes-1-15",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿Qué consecuencias demográficas identifica el tema de la guerra?",
+    "options": [
+      "Bajas militares y civiles, desplazamientos y un aumento de la orfandad.",
+      "Ausencia de víctimas civiles y regreso inmediato de todos los desplazados.",
+      "Crecimiento uniforme de la población adulta en todos los países.",
+      "El final de los desplazamientos antes del cierre del conflicto."
+    ],
+    "explanation": "La guerra afectó a combatientes y población civil y alteró la composición de muchas familias.",
+    "notesPages": "6"
+  },
+  {
+    "id": "guerra-apuntes-1-16",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿Qué potencia ganó peso económico y financiero respecto a Europa tras la guerra?",
+    "options": [
+      "Estados Unidos.",
+      "El Imperio austrohúngaro.",
+      "El Imperio otomano.",
+      "Bulgaria."
+    ],
+    "explanation": "El peso industrial y financiero de Estados Unidos creció mientras Europa afrontaba destrucción, deudas y reconstrucción.",
+    "notesPages": "7"
+  },
+  {
+    "id": "guerra-apuntes-1-17",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿Qué tratado de la Paz de París fijó las condiciones de paz con Alemania?",
+    "options": [
+      "Versalles.",
+      "Trianon.",
+      "Neuilly.",
+      "Sèvres."
+    ],
+    "explanation": "Versalles incluyó pérdidas de territorio, limitaciones militares y disposiciones sobre reparaciones.",
+    "notesPages": "7"
+  },
+  {
+    "id": "guerra-apuntes-1-18",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿Qué zona debía permanecer desmilitarizada según el tratado con Alemania?",
+    "options": [
+      "Renania.",
+      "La costa dálmata.",
+      "La península de Istria.",
+      "El puerto de Fiume."
+    ],
+    "explanation": "Las disposiciones de Versalles desmilitarizaron la margen izquierda del Rin y una franja de la derecha.",
+    "notesPages": "7"
+  },
+  {
+    "id": "guerra-apuntes-1-19",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿Qué tratado estableció la paz con Austria y reconoció el nuevo mapa tras la disolución imperial?",
+    "options": [
+      "Saint-Germain-en-Laye.",
+      "Trianon.",
+      "Neuilly.",
+      "Brest-Litovsk."
+    ],
+    "explanation": "Saint-Germain fue el tratado con Austria. Para Hungría se negoció Trianon.",
+    "notesPages": "8"
+  },
+  {
+    "id": "guerra-apuntes-1-20",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿Qué tratado obligó a Hungría a ceder territorios a varios vecinos?",
+    "options": [
+      "Trianon.",
+      "Versalles.",
+      "Sèvres.",
+      "Saint-Germain-en-Laye."
+    ],
+    "explanation": "El tratado afectó a fronteras con Rumanía, Checoslovaquia y el reino que luego se llamaría Yugoslavia.",
+    "notesPages": "8"
+  },
+  {
+    "id": "guerra-apuntes-1-21",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿Qué país perdió su salida al Egeo como consecuencia de la posguerra regulada por Neuilly?",
+    "options": [
+      "Bulgaria.",
+      "Hungría.",
+      "Alemania.",
+      "Austria."
+    ],
+    "explanation": "Bulgaria cedió Tracia occidental a las potencias aliadas y el territorio terminó bajo soberanía griega.",
+    "notesPages": "8"
+  },
+  {
+    "id": "guerra-apuntes-1-22",
+    "topic": "guerra",
+    "level": 1,
+    "prompt": "¿Qué tratado de la posguerra está asociado con el reparto de territorios del Imperio otomano?",
+    "options": [
+      "Sèvres.",
+      "Neuilly.",
+      "Trianon.",
+      "Versalles."
+    ],
+    "explanation": "Sèvres se firmó en 1920. El posterior Tratado de Lausana sustituyó sus disposiciones para Turquía.",
+    "notesPages": "8"
+  },
+  {
+    "id": "guerra-apuntes-2-01",
+    "topic": "guerra",
+    "level": 2,
+    "prompt": "¿Qué diferencia a la disputa de Alsacia-Lorena del atentado de Sarajevo al explicar la guerra?",
+    "options": [
+      "La primera era una rivalidad de fondo y el segundo desencadenó la crisis inmediata.",
+      "Ambos ocurrieron a la vez y fueron consecuencias del armisticio.",
+      "La primera fue el detonante de 1914 y el segundo un tratado territorial posterior.",
+      "Ambos fueron conflictos coloniales entre las mismas dos potencias."
+    ],
+    "explanation": "Un proceso de largo recorrido explica tensiones previas. Un detonante ayuda a entender cuándo estalló la crisis.",
+    "notesPages": "5"
+  },
+  {
+    "id": "guerra-apuntes-2-02",
+    "topic": "guerra",
+    "level": 2,
+    "prompt": "¿Por qué buscaba Alemania derrotar rápidamente a Francia en la etapa de movimientos?",
+    "options": [
+      "Para dirigir después más fuerzas contra Rusia y evitar una larga guerra simultánea en dos frentes.",
+      "Para dedicar todas sus tropas a las colonias africanas desde el primer día.",
+      "Para detener el avance de Estados Unidos desde Italia en 1914.",
+      "Para mantener intacto un frente fijo por tiempo indefinido."
+    ],
+    "explanation": "La posición geográfica de Francia y Rusia condicionó la búsqueda alemana de una victoria rápida en el oeste.",
+    "notesPages": "5–6"
+  },
+  {
+    "id": "guerra-apuntes-2-03",
+    "topic": "guerra",
+    "level": 2,
+    "prompt": "¿Qué vínculo conecta la invasión de Bélgica con el fracaso de una victoria alemana rápida?",
+    "options": [
+      "La violación de la neutralidad contribuyó a la intervención británica al lado de Francia.",
+      "Bélgica se unió al bando central y bloqueó la llegada de los británicos.",
+      "Alemania renunció a avanzar hacia Francia antes de entrar en Bélgica.",
+      "Reino Unido se retiró al perder sus derechos sobre Bélgica."
+    ],
+    "explanation": "La entrada militar británica se relacionó con el ataque a la neutralidad belga y con intereses estratégicos británicos.",
+    "notesPages": "6"
+  },
+  {
+    "id": "guerra-apuntes-2-04",
+    "topic": "guerra",
+    "level": 2,
+    "prompt": "¿Qué explica la paradoja de que las trincheras protegieran pero prolongaran el estancamiento?",
+    "options": [
+      "La cobertura favorecía al defensor y salir de ella dejaba al atacante expuesto.",
+      "Las trincheras aceleraban cada ataque y hacían imposible la defensa.",
+      "La artillería dejó de alcanzar por completo el frente occidental.",
+      "Los dos bandos acordaron no intentar avances."
+    ],
+    "explanation": "Proteger posiciones y cruzar terreno bajo fuego eran problemas distintos. Esto favorecía la defensa.",
+    "notesPages": "6"
+  },
+  {
+    "id": "guerra-apuntes-2-05",
+    "topic": "guerra",
+    "level": 2,
+    "prompt": "¿Qué cambio de 1917–1918 debilitó a un aliado y, a la vez, reforzó al bando aliado por otra vía?",
+    "options": [
+      "La retirada de Rusia y la entrada de Estados Unidos.",
+      "La entrada de Rusia tras la retirada británica.",
+      "La retirada de Francia y la entrada del Imperio otomano en la Entente.",
+      "La retirada de Italia de las Potencias Centrales en 1918 y la entrada de Bulgaria entre los aliados."
+    ],
+    "explanation": "La revolución rusa y la intervención estadounidense cambiaron el equilibrio por mecanismos distintos.",
+    "notesPages": "6"
+  },
+  {
+    "id": "guerra-apuntes-2-06",
+    "topic": "guerra",
+    "level": 2,
+    "prompt": "¿Qué relación explica el nuevo peso estadounidense respecto a los Estados europeos en la posguerra?",
+    "options": [
+      "La reconstrucción europea aumentó su necesidad de crédito y productos estadounidenses.",
+      "La destrucción de fábricas estadounidenses obligó a pedir crédito general a Europa.",
+      "Europa salió de la guerra sin deuda ni necesidades de importación.",
+      "El acceso europeo a crédito dejó de relacionarse con su reconstrucción."
+    ],
+    "explanation": "La guerra desplazó el peso productivo y financiero hacia Estados Unidos y dejó a varios Estados europeos endeudados.",
+    "notesPages": "7"
+  },
+  {
+    "id": "guerra-apuntes-2-07",
+    "topic": "guerra",
+    "level": 2,
+    "prompt": "¿Cuál es una lectura prudente de la relación entre destrucción, conflicto social y extremismo de entreguerras?",
+    "options": [
+      "La destrucción y la inseguridad agravaron tensiones que distintos movimientos aprovecharon.",
+      "La destrucción garantizó la misma respuesta política en todos los países.",
+      "El conflicto social solo existió durante las operaciones militares.",
+      "Todos los países europeos pasaron inmediatamente por la misma revolución."
+    ],
+    "explanation": "Los apuntes conectan crisis social, temor a la revolución y radicalización. Las respuestas políticas variaron según el país.",
+    "notesPages": "7"
+  },
+  {
+    "id": "guerra-apuntes-2-08",
+    "topic": "guerra",
+    "level": 2,
+    "prompt": "¿Cómo se relacionan las pérdidas territoriales, las limitaciones militares y las reparaciones de Versalles?",
+    "options": [
+      "Eran instrumentos distintos para reorganizar fronteras, reducir capacidad militar y ordenar compensaciones.",
+      "Eran tres términos para designar el mismo cambio de moneda.",
+      "Los tres pretendían restaurar el ejército alemán y sus antiguas fronteras.",
+      "Los tres se aplicaron únicamente a Hungría en Trianon."
+    ],
+    "explanation": "Separar las medidas permite entender sus efectos y la reacción política posterior.",
+    "notesPages": "7"
+  },
+  {
+    "id": "guerra-apuntes-2-09",
+    "topic": "guerra",
+    "level": 2,
+    "prompt": "¿Qué comparación muestra que la Paz de París no fue un solo tratado?",
+    "options": [
+      "Versalles reguló la paz con Alemania, Saint-Germain con Austria y Trianon con Hungría.",
+      "Versalles y Trianon fueron dos nombres del mismo acuerdo con Alemania.",
+      "Todos los anexos de Versalles se firmaron únicamente con Reino Unido.",
+      "Saint-Germain trató las fronteras de Bulgaria y Neuilly las de Austria."
+    ],
+    "explanation": "Los vencedores negociaron tratados distintos con cada potencia derrotada.",
+    "notesPages": "7–8"
+  },
+  {
+    "id": "guerra-apuntes-2-10",
+    "topic": "guerra",
+    "level": 2,
+    "prompt": "¿Qué ilustra que parte de Dalmacia quedara fuera de las ganancias italianas tras la guerra?",
+    "options": [
+      "La distancia entre algunas promesas de guerra y el reparto territorial de posguerra.",
+      "La ausencia de negociaciones territoriales con Italia.",
+      "La derrota de Italia como miembro del bando central en 1918.",
+      "La entrega de todos los territorios adriáticos reclamados por Italia."
+    ],
+    "explanation": "El resultado alimentó en Italia la narrativa nacionalista de una victoria incompleta.",
+    "notesPages": "8"
+  },
+  {
+    "id": "guerra-apuntes-2-11",
+    "topic": "guerra",
+    "level": 2,
+    "prompt": "¿Por qué conviene distinguir los mandatos del Próximo Oriente de una anexión directa?",
+    "options": [
+      "El control de una potencia mandataria coexistía con un marco jurídico internacional distinto de la anexión.",
+      "Los mandatos implicaban soberanía local plena desde su primer día.",
+      "La potencia mandataria tenía que retirar inmediatamente toda autoridad.",
+      "La anexión directa dejaba el territorio enteramente fuera del dominio de otra potencia."
+    ],
+    "explanation": "El sistema de mandatos mantuvo formas de subordinación y estableció una figura jurídica diferente de la anexión.",
+    "notesPages": "8"
   }
 ]
