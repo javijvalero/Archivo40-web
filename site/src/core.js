@@ -3,6 +3,7 @@ export const topics = { imperialismo: 'Imperialismo', guerra: 'Primera Guerra Mu
 export const ranks = ['4.º ESO · Medio-alto', '4.º ESO · Sobresaliente', 'Desafío universitario'];
 const counts = [15, 15, 10];
 const notesCounts = [15, 5, 0];
+export const questionMs = 30_000;
 export const emptyState = () => ({ balance: 0, attempt: null, recent: [], ledger: [], best: 0 });
 
 export function shuffle(items, random = Math.random) {
@@ -56,13 +57,31 @@ export function start(state, bank, topic, date = Date.now(), random = Math.rando
 
 export function answer(state, selected, date = Date.now()) {
   const current = state.attempt;
-  if (current?.phase !== 'question' || !Number.isInteger(selected) || selected < 0 || selected > 3) return state;
+  if (current?.phase !== 'question') return state;
+  const timedOut = current.deadline != null && date >= current.deadline;
+  if (timedOut) return { ...state, attempt: { ...current, selected: null, phase: 'feedback', end: 'timeout', deadline: null, remainingMs: null } };
+  if (!Number.isInteger(selected) || selected < 0 || selected > 3) return state;
   const correct = current.correct + Number(selected === 0);
   const earned = checkpoints.get(correct) ?? current.earned;
   const delta = earned - current.earned;
   const next = delta ? transacted(state, delta, 'Control ' + correct, date) : state;
   return { ...next, best: Math.max(next.best, correct),
-    attempt: { ...current, selected, correct, earned, phase: 'feedback', end: selected !== 0 ? 'wrong' : correct === 40 ? 'win' : null } };
+    attempt: { ...current, selected, correct, earned, phase: 'feedback', deadline: null, remainingMs: null,
+      end: selected !== 0 ? 'wrong' : correct === 40 ? 'win' : null } };
+}
+
+export function runClock(state, date = Date.now()) {
+  const attempt = state.attempt;
+  if (attempt?.phase !== 'question') return state;
+  if (attempt.deadline != null) return answer(state, null, date);
+  return { ...state, attempt: { ...attempt, deadline: date + (attempt.remainingMs ?? questionMs), remainingMs: null } };
+}
+
+export function pauseClock(state, date = Date.now()) {
+  const attempt = state.attempt;
+  if (attempt?.phase !== 'question' || attempt.deadline == null) return state;
+  if (date >= attempt.deadline) return answer(state, null, date);
+  return { ...state, attempt: { ...attempt, deadline: null, remainingMs: attempt.deadline - date } };
 }
 
 export function advance(state) {

@@ -1,14 +1,19 @@
-import { emptyState, checkpoints, topics, ranks, start, answer, advance, abandon, redeem } from './core.js';
+import { emptyState, checkpoints, topics, ranks, start, answer, advance, abandon, redeem, runClock, pauseClock, questionMs } from './core.js';
+import { hostLine, makeSound } from './show.js';
 
 const $ = selector => document.querySelector(selector);
 const screen = $('#screen');
 const dialog = $('#dialog');
 const storageKey = 'archivo40-v1';
+const soundKey = 'archivo40-sonido-v1';
+const sound = makeSound();
 let bank = [];
 let state;
 let choice = null;
 let view = 'home';
 let selectedTopic = 'mixto';
+let soundEnabled = false;
+let displayedSecond;
 
 function persist(next) {
   localStorage.setItem(storageKey, JSON.stringify(next));
@@ -60,12 +65,32 @@ function home() {
         ${Object.entries(topics).map(([id, name]) => `<option value="${id}">${name}</option>`).join('')}
       </select>
       <div class="rules"><p>Las primeras 20 preguntas de cada nueva partida se basan en los apuntes.</p>
-        <p>Un fallo cierra la partida. Los minutos asegurados se quedan en tu saldo.</p>
+        <p>Tienes 30 segundos por pregunta. Un fallo o quedarte sin tiempo cierra la partida y conserva los minutos asegurados.</p>
         <p>${active ? 'Tu partida en curso se puede continuar gratis.' : state.balance === 0 ? 'Con el saldo a cero, el intento es gratis.' : state.balance < 10 ? 'Con 1–9 min, puedes canjear el saldo que queda para volver a jugar gratis.' : 'Un nuevo intento descuenta 10 min del saldo.'}</p></div>
       <button id="start" class="primary" ${!active && state.balance > 0 && state.balance < 10 ? 'disabled' : ''}>${active ? 'Continuar partida' : state.balance === 0 ? 'Empezar gratis' : 'Empezar · −10 min'}</button>
       <p class="error" id="screen-error" role="alert"></p>
     </section>
     ${ladder()}
+  </div>`;
+}
+
+function host(attempt) {
+  return `<div class="host">
+    <img src="./assets/ren.jpg" alt="" width="50" height="50">
+    <div><strong>Ren</strong><p id="host-line">${hostLine(attempt)}</p></div>
+  </div>`;
+}
+
+function secondsLeft(attempt, date = Date.now()) {
+  return Math.max(0, Math.ceil((attempt.deadline == null ? attempt.remainingMs ?? questionMs : attempt.deadline - date) / 1000));
+}
+
+function countdown(attempt) {
+  const seconds = secondsLeft(attempt);
+  return `<div id="countdown" class="countdown${seconds <= 10 ? ' urgent' : ''}">
+    <span class="on-air"><span aria-hidden="true">●</span> En directo</span>
+    <span id="seconds" role="timer" aria-label="Segundos restantes">${seconds} s</span>
+    <progress id="timebar" aria-label="Tiempo restante" max="30" value="${seconds}"></progress>
   </div>`;
 }
 
@@ -77,14 +102,16 @@ function question(attempt) {
   const prize = correct && checkpoints.get(attempt.correct);
   const body = `<section class="paper question">
     <div class="panel-heading"><span>PREGUNTA ${String(attempt.index + 1).padStart(2, '0')} / 40</span><span class="rank rank-${q.level}">${ranks[q.level - 1]}</span></div>
+    ${feedback ? '' : countdown(attempt)}
     <div class="topic">${topics[q.topic]}${q.notesPages ? ' · Apuntes' : ''}</div><h1 id="question-title" tabindex="-1">${q.prompt}</h1>
+    ${host(attempt)}
     <div class="options" role="group" aria-labelledby="question-title">
     ${entry.order.map((option, i) => {
       const pressed = (feedback ? attempt.selected : choice) === option;
       const decoration = feedback && option === 0 ? 'right' : feedback && pressed ? 'wrong' : '';
       return `<button class="option ${decoration}" data-option="${option}" aria-pressed="${pressed}" ${feedback ? 'disabled' : ''}><b>${'ABCD'[i]}</b><span>${q.options[option]}</span>${decoration ? `<strong aria-label="${decoration === 'right' ? 'Correcta' : 'Incorrecta'}">${decoration === 'right' ? '✓' : '×'}</strong>` : ''}</button>`;
     }).join('')}</div>
-    ${feedback ? `<div id="answer-feedback" tabindex="-1" class="feedback ${correct ? 'positive' : 'negative'}"><strong>${prize ? '◆ Control asegurado · ' + prize + ' min en esta partida' : correct ? 'Correcto' : 'Fin de la escalada'}</strong><p>${q.explanation}</p>${q.notesPages ? `<p><small>Apuntes · pág. ${q.notesPages}</small></p>` : ''}</div>
+    ${feedback ? `<div id="answer-feedback" tabindex="-1" class="feedback ${correct ? 'positive' : 'negative'}"><strong>${prize ? '◆ Control asegurado · ' + prize + ' min en esta partida' : correct ? 'Correcto' : attempt.end === 'timeout' ? '¡Se acabó el tiempo!' : 'Fin de la escalada'}</strong><p>${q.explanation}</p>${q.notesPages ? `<p><small>Apuntes · pág. ${q.notesPages}</small></p>` : ''}</div>
       <button id="next" class="primary">${attempt.end ? 'Ver resultado' : 'Siguiente pregunta'}</button>` :
       '<button id="confirm-answer" class="primary" disabled>Confirmar respuesta</button>'}
     <button id="pause" class="flat">Guardar y salir</button><p class="error" id="screen-error" role="alert"></p>
@@ -94,7 +121,8 @@ function question(attempt) {
 
 function results(attempt) {
   return `<div class="session-grid"><section class="paper result"><div class="kicker">${attempt.end === 'win' ? '◆ EXPEDIENTE COMPLETADO' : 'FIN DE PARTIDA'}</div>
-    <h1>${attempt.end === 'win' ? '¡Cima alcanzada!' : 'Fin de la partida.'}</h1>
+    <h1 tabindex="-1">${attempt.end === 'win' ? '¡Cima alcanzada!' : 'Fin de la partida.'}</h1>
+    ${attempt.end !== 'quit' ? host(attempt) : ''}
     <p><strong>${attempt.correct}/40</strong> aciertos · <strong>${attempt.earned} min</strong> ganados y guardados.</p>
     <button id="return" class="primary">Volver a la portada</button>
   </section>${ladder(attempt.correct)}</div>`;
@@ -103,9 +131,44 @@ function results(attempt) {
 function render(focus = false) {
   $('#balance').textContent = state.balance;
   const attempt = state.attempt;
+  const timing = view === 'play' && attempt?.phase === 'question';
+  $('#wallet').disabled = timing;
+  $('#wallet').title = timing ? 'Guarda y sal para canjear durante una pregunta.' : '';
   screen.innerHTML = view === 'home' || !attempt ? home() : attempt.phase === 'finished' ? results(attempt) : question(attempt);
+  displayedSecond = timing ? secondsLeft(attempt) || undefined : undefined;
+  if (timing && displayedSecond <= 10) $('#host-line').textContent = hostLine(attempt, true);
   if ($('#topic')) $('#topic').value = selectedTopic;
-  if (focus) ($('#answer-feedback') || $('#question-title') || screen.querySelector('button'))?.focus({ preventScroll: true });
+  if (focus) ($('#answer-feedback') || $('#question-title') || screen.querySelector('h1'))?.focus({ preventScroll: true });
+}
+
+function playReaction() {
+  if (!soundEnabled || state.attempt?.phase !== 'feedback') return;
+  const { selected, correct } = state.attempt;
+  sound.reaction(selected === 0 ? checkpoints.has(correct) ? 'prize' : 'correct' : 'end');
+}
+
+function tick() {
+  const clock = $('#countdown');
+  const attempt = state?.attempt;
+  if (!clock || attempt?.deadline == null) return;
+  const seconds = secondsLeft(attempt);
+  if (seconds === displayedSecond) return;
+  displayedSecond = seconds;
+  $('#seconds').textContent = `${seconds} s`;
+  $('#timebar').value = seconds;
+  if (seconds === 0) {
+    if (edit(s => s.attempt?.deadline === attempt.deadline && s.attempt.index === attempt.index ? answer(s, null) : s)) {
+      choice = null;
+      playReaction();
+      render(true);
+    }
+    return;
+  }
+  if (seconds <= 10) {
+    clock.classList.add('urgent');
+    $('#host-line').textContent = hostLine(attempt, true);
+    if (soundEnabled && !document.hidden) sound.pulse(seconds);
+  }
 }
 
 function openDialog(content) {
@@ -138,22 +201,33 @@ screen.addEventListener('click', event => {
   }
   switch (button.id) {
     case 'start':
-      if (!state.attempt || state.attempt.phase === 'finished') {
-        if (!edit(s => start(s, bank, selectedTopic))) return;
-      }
+      if (soundEnabled) void sound.unlock();
+      if (!edit(s => runClock(!s.attempt || s.attempt.phase === 'finished' ? start(s, bank, selectedTopic) : s))) return;
       choice = null; view = 'play'; render(true); break;
     case 'confirm-answer':
-      if (choice !== null && edit(s => answer(s, choice))) { choice = null; render(true); }
+      if (choice !== null && edit(s => answer(s, choice))) { choice = null; playReaction(); render(true); }
       break;
     case 'next':
-      if (edit(advance)) { choice = null; render(true); window.scrollTo(0, 0); }
+      if (edit(s => runClock(advance(s)))) { choice = null; render(true); window.scrollTo(0, 0); }
       break;
     case 'pause':
+      if (!edit(s => pauseClock(s))) return;
     case 'return':
       view = 'home'; render(); window.scrollTo(0, 0); break;
   }
 });
 
+function showSoundStatus() {
+  $('#sound').setAttribute('aria-pressed', String(soundEnabled));
+  $('#sound').title = soundEnabled ? 'Silenciar efectos de sonido' : 'Activar efectos de sonido';
+}
+
+$('#sound').addEventListener('click', async () => {
+  soundEnabled = !soundEnabled && await sound.unlock();
+  showSoundStatus();
+  try { localStorage.setItem(soundKey, String(soundEnabled)); } catch {}
+  if (soundEnabled) sound.pulse(10);
+});
 $('#wallet').addEventListener('click', wallet);
 dialog.addEventListener('click', event => {
   const button = event.target.closest('button');
@@ -179,7 +253,11 @@ try {
   if (!response.ok) throw Error('Banco no disponible');
   bank = await response.json();
   refresh();
+  soundEnabled = localStorage.getItem(soundKey) === 'true';
+  showSoundStatus();
   render();
+  window.setInterval(tick, 160);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) tick(); });
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(() => {});
 } catch {
   screen.innerHTML = '<section class="paper"><h1>No se pudo abrir el archivo.</h1><p>Recarga con conexión y comprueba que el navegador permite guardar el progreso.</p></section>';
